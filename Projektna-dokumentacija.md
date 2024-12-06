@@ -1,5 +1,7 @@
 # Plan projekta
 ## Fazni pristup
 ## Terminski plan projekta
-## Gantogram
+## Zaduženja članova tima
 ## Izračun troškova
+## Proračun i budžet projekta
+## Ponuda naručitelju
