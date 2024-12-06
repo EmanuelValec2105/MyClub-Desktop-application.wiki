@@ -21,7 +21,7 @@
 ## [Dizajn softverskog sustava](https://github.com/foivz/rpp24-dcernjevi21-evalec21-fkundih21/wiki/Tehni%C4%8Dka-dokumentacija#dizajn-softverskog-sustava)
 1. [Arhitektura sustava](https://github.com/foivz/rpp24-dcernjevi21-evalec21-fkundih21/wiki/Tehni%C4%8Dka-dokumentacija#arhitektura-sustava)
 2. [Detaljna specifikacija slučajeva korištenja](https://github.com/foivz/rpp24-dcernjevi21-evalec21-fkundih21/wiki/Tehni%C4%8Dka-dokumentacija#detaljna-specifikacija-slu%C4%8Dajeva-kori%C5%A1tenja)
-3. [Detaljna specifikacija vizualizacije podataka] (https://github.com/foivz/rpp24-dcernjevi21-evalec21-fkundih21/wiki/Tehni%C4%8Dka-dokumentacija#detaljna-specifikacija-vizualizacije-podataka)
+3. [Detaljna specifikacija vizualizacije podataka](https://github.com/foivz/rpp24-dcernjevi21-evalec21-fkundih21/wiki/Tehni%C4%8Dka-dokumentacija#detaljna-specifikacija-vizualizacije-podataka)
 
 ## [Podaci o testiranju](https://github.com/foivz/rpp24-dcernjevi21-evalec21-fkundih21/wiki/Tehni%C4%8Dka-dokumentacija#podaci-o-testiranju)
 
