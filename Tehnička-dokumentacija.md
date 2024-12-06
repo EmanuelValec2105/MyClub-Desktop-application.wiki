@@ -1,30 +1,30 @@
-# Specifikacija korisničkih zahtjeva
+# 5. Specifikacija korisničkih zahtjeva
 
-## Uvod
+## 5.1. Uvod
 
-### Svrha
+### 5.1.1. Svrha
 
 Svrha ovog dokumenta je pružiti jasno definiranu specifikaciju zahtjeva za softversko rješenje namijenjeno upravljanju sportskim klubom. Dokument je namijenjen svim sudionicima projekta, uključujući tim za razvoj, naručitelja te korisnike sustava (administratore, trenere i članove kluba). Njegov cilj je osigurati razumijevanje svih funkcionalnosti i ograničenja sustava kako bi se olakšala implementacija, testiranje i korištenje rješenja. Dokument služi kao temelj za dizajn, razvoj i testiranje aplikacije.
 
-### Opseg
+### 5.1.2. Opseg
 
 Ova aplikacija pod nazivom "MyClub" (naziv koji će se koristiti u ostatku dokumenta) pokriva domenu upravljanja sportskim klubovima i omogućuje lakšu organizaciju, komunikaciju i praćenje sportskih aktivnosti unutar kluba. Olakšava rad sportskim trenerima, sportašima, kao i upravi kluba kroz digitalizaciju administrativnih zadataka, poput vođenja termina treninga, statistika momčadi, evidencije dolazaka i praćenja članarina.
 
 Sportski klubovi često imaju problema s učinkovitim upravljanjem rasporedima treninga, komunikacijom između trenera i sportaša, vođenjem evidencije dolazaka, članarina i financijskih izvještaja. Ručno vođenje ovih zadataka može biti dugotrajno i sklono greškama, a često nedostaje i centralizirani sustav koji omogućuje svim korisnicima (sportašima, trenerima, upravi) jednostavan pregled i upravljanje ključnim informacijama u realnom vremenu kao MyClub.
 
-### Definicije, akronimi, skraćenice
-### Reference
-### Struktura dokumenta
+### 5.1.3. Definicije, akronimi, skraćenice
+### 5.1.4. Reference
+### 5.1.5. Struktura dokumenta
 
-## Općeniti opis
+## 5.2. Općeniti opis
 
-### Perspektiva proizvoda
+### 5.2.1. Perspektiva proizvoda
 
 Softversko rješenje za upravljanje sportskim klubom zamišljeno je kao neovisno i samostalno, ali može biti integrirano s drugim sustavima ako se ukaže potreba. Glavna svrha je digitalizacija procesa poput upravljanja članovima, treninzima, događajima i financijama, čime zamjenjuje tradicionalne metode vođenja evidencija.
 
 Osnovna tehnologija uključuje relacijsku bazu podataka za pohranu podataka i web servise za slanje obavijesti (npr. SMTP). Komunikacija se odvija putem TCP/IP protokola, a razmjena podataka koristi JSON ili XML formate, osiguravajući kompatibilnost s vanjskim sustavima.
 
-### Funkcije proizvoda
+### 5.2.2. Funkcije proizvoda
 
 Glavne funkcije softverskog rješenja:
 
@@ -38,7 +38,7 @@ Glavne funkcije softverskog rješenja:
 * Izrada izvještaja za utakmice (evidencija rezultata, performansa igrača, broj kartona)
 * Ocjenjivanje sportaša i praćenje napretka
 
-### Karakteristike korisnika
+### 5.2.3. Karakteristike korisnika
 
 Softversko rješenje namijenjeno je različitim grupama korisnika s različitim ulogama unutar sportskog kluba:
 
@@ -60,7 +60,7 @@ Softversko rješenje namijenjeno je različitim grupama korisnika s različitim 
   * Razina tehničke pismenosti: Osnovna
   * Učestalost korištenja: Povremeno, ovisno o rasporedu treninga i događanja.
 
-### Ograničenja
+### 5.2.4. Ograničenja
 
 * Zakonske i korporativne regulative: Poštivanje zakonskih zahtjeva za zaštitu osobnih podataka (npr. GDPR), potreba za vođenjem financijske dokumentacije na način propisan zakonom (evidencija članarina, plaćanja i sl.) te eventualne interne politike kluba u pogledu sigurnosti, upravljanja identitetima, prava pristupa i pohrane podataka.
 
@@ -69,7 +69,7 @@ Softversko rješenje namijenjeno je različitim grupama korisnika s različitim 
 * Integracija s drugim sustavima: Integracija s postojećim internim sustavima kluba, koji mogu biti zastarjeli, slabo dokumentirani ili teško prilagodljivi, te ovisnost o vanjskim servisima (npr. za slanje e-maila ili online plaćanja) čije promjene u API-ju ili dostupnosti mogu utjecati na rad aplikacije.
 
 
-### Pretpostavke i ovisnosti
+### 5.2.5. Pretpostavke i ovisnosti
 
 * Pretpostavke
 
@@ -85,11 +85,11 @@ Softversko rješenje namijenjeno je različitim grupama korisnika s različitim 
    * Postoji li mogućnost uvođenja novih modula ili značajnih funkcionalnih proširenja (npr. sustav za online prijenose utakmica, napredna analitika za treninge) koji bi zahtijevali prilagodbu postojećih zahtjeva?
    * Hoće li se u budućnosti tražiti integracija s mobilnim aplikacijama, pametnim satovima ili drugim IoT uređajima, što bi moglo promijeniti način prikupljanja i prikaza podataka te zahtjeve za sigurnost i performanse?
 
-### Ostalo
+### 5.2.6. Ostalo
 
 Trenutno nema.
 
-## Funkcionalni zahtjevi
+## 5.3. Funkcionalni zahtjevi
 
 F01| Registracija / Prijava
 -|-
@@ -141,10 +141,17 @@ Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
 
 
 
-## Nefunkcionalni zahtjevi
+## 5.4. Nefunkcionalni zahtjevi
 
+### 5.4.1. Izgled softvera
+### 5.4.2. Upotrebljivost softvera
+### 5.4.3. Performanse softvera
+### 5.4.4. Izvođenje softvera i okruženje
+### 5.4.5. Sigurnost i privatnost
 
-# Dizajn softverskog sustava
+## 5.5. Skice zaslona
+
+# 6. Dizajn softverskog sustava
 
 ## Arhitektura sustava
 
@@ -153,13 +160,13 @@ Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
 ## Detaljna specifikacija vizualizacije podataka
 
 
-# Podaci o testiranju
+# 7. Podaci o testiranju
 
 
-# Podešavanje razvojne okoline
+# 8. Podešavanje razvojne okoline
 
 
-# Uvođenje programa u rad
+# 9. Uvođenje programa u rad
 
 
-# 
+# 10. Korisnička dokumentacija
