@@ -16,3 +16,15 @@
 ## Detaljna specifikacija slučajeva korištenja
 
 ## Detaljna specifikacija vizualizacije podataka
+
+
+# Podaci o testiranju
+
+
+# Podešavanje razvojne okoline
+
+
+# Uvođenje programa u rad
+
+
+# 
