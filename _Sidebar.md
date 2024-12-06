@@ -1,7 +1,7 @@
 # Sadržaj
 1. [O projektu](https://github.com/foivz/rpp24-dcernjevi21-evalec21-fkundih21/wiki/Po%C4%8Detna-stranica#o-projektu)
-- [Sažetak](https://github.com/foivz/rpp24-dcernjevi21-evalec21-fkundih21/wiki/Po%C4%8Detna-stranica#o-projektu)
-- [Naručitelj](https://github.com/foivz/rpp24-dcernjevi21-evalec21-fkundih21/wiki/Po%C4%8Detna-stranica#o-projektu)
+ - [Sažetak](https://github.com/foivz/rpp24-dcernjevi21-evalec21-fkundih21/wiki/Po%C4%8Detna-stranica#o-projektu)
+ - [Naručitelj](https://github.com/foivz/rpp24-dcernjevi21-evalec21-fkundih21/wiki/Po%C4%8Detna-stranica#o-projektu)
 2. [Projektni tim](https://github.com/foivz/rpp24-dcernjevi21-evalec21-fkundih21/wiki/Po%C4%8Detna-stranica#o-projektu)
 ## [Plan projekta](https://github.com/foivz/rpp24-dcernjevi21-evalec21-fkundih21/wiki/Po%C4%8Detna-stranica#o-projektu)
 1. [Fazni pristup](https://github.com/foivz/rpp24-dcernjevi21-evalec21-fkundih21/wiki/Po%C4%8Detna-stranica#o-projektu)
