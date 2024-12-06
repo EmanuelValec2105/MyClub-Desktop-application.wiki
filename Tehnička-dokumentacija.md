@@ -2,17 +2,34 @@
 
 ## Uvod
 
-## Općeniti opis
-
 ### Svrha
 
 Svrha ovog dokumenta je pružiti jasno definiranu specifikaciju zahtjeva za softversko rješenje namijenjeno upravljanju sportskim klubom. Dokument je namijenjen svim sudionicima projekta, uključujući tim za razvoj, naručitelja te korisnike sustava (administratore, trenere i članove kluba). Njegov cilj je osigurati razumijevanje svih funkcionalnosti i ograničenja sustava kako bi se olakšala implementacija, testiranje i korištenje rješenja. Dokument služi kao temelj za dizajn, razvoj i testiranje aplikacije.
 
 ### Opseg
 
-Ova aplikacija pod nazivom "MyClub" (naziv koji će se koristiti u ostatku dokumenta) predstavlja novo rješenje koje pokriva domenu upravljanja sportskim klubovima i omogućuje lakšu organizaciju, komunikaciju i praćenje sportskih aktivnosti unutar kluba. Olakšava rad sportskim trenerima, sportašima, kao i upravi kluba kroz digitalizaciju administrativnih zadataka, poput vođenja termina treninga, statistika momčadi, evidencije dolazaka i praćenja članarina.
+Ova aplikacija pod nazivom "MyClub" (naziv koji će se koristiti u ostatku dokumenta) pokriva domenu upravljanja sportskim klubovima i omogućuje lakšu organizaciju, komunikaciju i praćenje sportskih aktivnosti unutar kluba. Olakšava rad sportskim trenerima, sportašima, kao i upravi kluba kroz digitalizaciju administrativnih zadataka, poput vođenja termina treninga, statistika momčadi, evidencije dolazaka i praćenja članarina.
 
 Sportski klubovi često imaju problema s učinkovitim upravljanjem rasporedima treninga, komunikacijom između trenera i sportaša, vođenjem evidencije dolazaka, članarina i financijskih izvještaja. Ručno vođenje ovih zadataka može biti dugotrajno i sklono greškama, a često nedostaje i centralizirani sustav koji omogućuje svim korisnicima (sportašima, trenerima, upravi) jednostavan pregled i upravljanje ključnim informacijama u realnom vremenu poput MyClub.
+
+### Definicije, akronimi, skraćenice
+### Reference
+### Struktura dokumenta
+
+## Općeniti opis
+
+## Perspektiva proizvoda
+
+Softversko rješenje može funkcionirati kao samostalan sustav namijenjen vođenju sportskog kluba, ali je predviđeno i za integraciju s postojećim ili budućim sustavima kluba. Na primjer, ako klub već koristi neki ERP sustav za financije, naše rješenje može preuzimati podatke o plaćanjima ili vraćati ažurirane informacije o statusima članarina. Isto tako, može se integrirati s internim sustavima za upravljanje ljudskim resursima ili sustavom za evidenciju sportskih rezultata i natjecanja na klupskoj ili saveznoj razini.
+
+Ukoliko je rješenje dio šireg sustava, zahtjevi tog šireg sustava imaju prioritet, a naše rješenje mora osigurati ispravnu razmjenu podataka putem jasno definiranih sučelja (npr. REST API, CSV export/import, XML ili JSON format). Time se postiže usklađen rad, gdje se ključni podaci (npr. o korisnicima, financijama, utakmicama) bez poteškoća mogu dijeliti između našeg rješenja i drugih dijelova sustava.
+
+Vanjski sustavi i softver koji se koriste uključuju:
+
+* Bazu podataka (RDBMS): Na primjer, MySQL ili PostgreSQL za spremanje podataka o korisnicima, terminima, članarinama i dr.
+* Operacijski sustav: Na serveru može biti Linux ili Windows, a klijenti će se spojiti putem web preglednika (Chrome, Firefox, Safari, Edge).
+* Web servisi i API: Sustav može koristiti usluge za slanje mailova, provjeru podataka (npr. integracija s vanjskim registrom sportskih rezultata) ili online plaćanja (npr. PayPal API). Komunikacija s tim servisima ide standardnim HTTP/HTTPS protokolom, najčešće u JSON formatu.
+
 
 ### Funkcije proizvoda
 
