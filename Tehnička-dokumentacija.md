@@ -4,9 +4,29 @@
 
 ## Općeniti opis
 
+### Svrha
+
+Svrha ovog dokumenta je pružiti jasno definiranu specifikaciju zahtjeva za softversko rješenje namijenjeno upravljanju sportskim klubom. Dokument je namijenjen svim sudionicima projekta, uključujući tim za razvoj, naručitelja te korisnike sustava (administratore, trenere i članove kluba). Njegov cilj je osigurati razumijevanje svih funkcionalnosti i ograničenja sustava kako bi se olakšala implementacija, testiranje i korištenje rješenja. Dokument služi kao temelj za dizajn, razvoj i testiranje aplikacije.
+
+### Opseg
+
+Ova aplikacija pod nazivom "MyClub" (naziv koji će se koristiti u ostatku dokumenta) predstavlja novo rješenje koje pokriva domenu upravljanja sportskim klubovima i omogućuje lakšu organizaciju, komunikaciju i praćenje sportskih aktivnosti unutar kluba. Olakšava rad sportskim trenerima, sportašima, kao i upravi kluba kroz digitalizaciju administrativnih zadataka, poput vođenja termina treninga, statistika momčadi, evidencije dolazaka i praćenja članarina.
+
+Sportski klubovi često imaju problema s učinkovitim upravljanjem rasporedima treninga, komunikacijom između trenera i sportaša, vođenjem evidencije dolazaka, članarina i financijskih izvještaja. Ručno vođenje ovih zadataka može biti dugotrajno i sklono greškama, a često nedostaje i centralizirani sustav koji omogućuje svim korisnicima (sportašima, trenerima, upravi) jednostavan pregled i upravljanje ključnim informacijama u realnom vremenu poput MyClub.
+
 ### Funkcije proizvoda 
 
-Na početku se korisnik mora registrirati i zatim prijaviti u sustav. 
+Glavne funkcije softverskog rješenja:
+
+* Registracija i prijava korisnika
+* Upravljanje korisničkim profilima (prikaz i ažuriranje podataka)
+* Upravljanje terminima treninga (pregled, zakazivanje, odgađanje)
+* Pregled i potvrda dolazaka na treninge (potvrđivanje ili otkazivanje dolaska)
+* Evidencija dolazaka (vođenje evidencije i izrada izvještaja o prisutnosti)
+* Evidencija članarina i plaćanja
+* Upravljanje službenim utakmicama (pregled, zakazivanje, odgađanje)
+* Izrada izvještaja za utakmice (evidencija rezultata, performansa igrača, broj kartona)
+* Ocjenjivanje sportaša i praćenje napretka
 
 ## Funkcionalni zahtjevi
 
