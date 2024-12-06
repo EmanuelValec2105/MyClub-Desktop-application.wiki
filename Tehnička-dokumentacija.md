@@ -20,9 +20,9 @@ Sportski klubovi često imaju problema s učinkovitim upravljanjem rasporedima t
 
 ### 5.2.1. Perspektiva proizvoda
 
-Softversko rješenje za upravljanje sportskim klubom zamišljeno je kao neovisno i samostalno, ali može biti integrirano s drugim sustavima ako se ukaže potreba. Glavna svrha je digitalizacija procesa poput upravljanja članovima, treninzima, događajima i financijama, čime zamjenjuje tradicionalne metode vođenja evidencija.
+Softversko rješenje za upravljanje sportskim klubom je u potpunosti neovisno i samostalno. Implementira se kao novi sustav ili sustav koji zamjenjuje stari sustav koji je klub koristio. Glavna svrha je digitalizacija procesa poput upravljanja članovima, treninzima, događajima i financijama, čime zamjenjuje tradicionalne metode vođenja evidencija.
 
-Osnovna tehnologija uključuje relacijsku bazu podataka za pohranu podataka i web servise za slanje obavijesti (npr. SMTP). Komunikacija se odvija putem TCP/IP protokola, a razmjena podataka koristi JSON ili XML formate, osiguravajući kompatibilnost s vanjskim sustavima.
+Osnovna tehnologija uključuje relacijsku bazu podataka za pohranu podataka i web servise za slanje obavijesti (npr. SMTP). Softver će se koristiti na Microsoft Windows operacijskom sustavu.
 
 ### 5.2.2. Funkcije proizvoda
 
@@ -44,7 +44,7 @@ Softversko rješenje namijenjeno je različitim grupama korisnika s različitim 
 
 * Administratori
 
-  *  Glavne odgovornosti: Upravljanje podacima o trenerima, članarinama i financijama kluba.
+  * Glavne odgovornosti: Upravljanje podacima o trenerima, članarinama i financijama kluba.
   * Razina tehničke pismenosti: Srednja do visoka.
   * Učestalost korištenja: Redovito.
 
