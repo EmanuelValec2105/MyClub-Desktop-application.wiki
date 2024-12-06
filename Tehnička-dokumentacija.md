@@ -6,6 +6,8 @@
 
 ### Funkcije proizvoda 
 
+Na početku se korisnik mora registrirati i zatim prijaviti u sustav. 
+
 ## Funkcionalni zahtjevi
 
 F01| Registracija / Prijava
@@ -27,7 +29,7 @@ Izvor / Porijeklo| Specifikacija projekta, Emanuel Valec
 F05| Evidencija dolazaka
 -|-
 Zahtjev | Sustav će omogućiti autoriziranim korisnicima (trenerima) da vode evidenciju dolaska te će korisnici moći pregledati svoje dolaske. Osim toga, treneri će moći izraditi izvještaje o redovitosti članova.
-Obrazloženje| Kada korisnici dođu na trening moraju evidentirati svoj dolazak. Na svojem profilu, svaki korisnik će imati pregled svojih evidencija. Trener će moći izraditi izvještaj o redovitosti članova na kojem će biti popis svih članova i zabilježene evidencije.
+Obrazloženje| Kada korisnici dođu na trening moraju evidentirati svoj dolazak. Na svojem profilu, svaki korisnik će moći pregledati svoje evidencije. Trener će moći izraditi izvještaj o redovitosti članova na kojem će biti popis svih članova i zabilježene evidencije.
 Način provjere| Nakon uspješne evidencije dolaska, na korisnikovom profilu se pojavljuje nova evidencija s današnjim datumom. Kada trener pritisne na gumb za izradu izvještaja, generira se novi izvještaj.  
 Prioritet [1-5] | 3
 Izvor / Porijeklo| Specifikacija projekta, Emanuel Valec
