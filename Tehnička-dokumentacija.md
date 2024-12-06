@@ -16,6 +16,7 @@ Prioritet [1-5] | Prioritet zahtjeva (1 – najveći prioritet, 5 najmanji prior
 Izvor / Porijeklo| Naziv dokumenta kojim je zahtjev propisan ili dionika
 koji je podnio zahtjev.
 
+
 F01| Registracija / Prijava
 -|-
 Zahtjev | Sustav će omogućiti registraciju i prijavu korisnika uz unos e-mail adrese, lozinke i kratkog opisa korisnika. Klub će odlučiti o primitku ili odbijanju upisa, a primljeni korisnici će se prijavljivati pomoću e-mail adrese i lozinke.
@@ -27,15 +28,15 @@ Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
 F06| Evidencija članarina i plaćanja
 -|-
 Zahtjev | Sustav će omogućiti klubu vođenje evidencije o plaćenim i neplaćenim članarinama te ostalim troškovima.
-Obrazloženje| Klub će imati pristup evidenciji članairina koja je potrebna za upravljanje financijama kluba
-Način provjere| ...
+Obrazloženje| Klub će imati pristup evidenciji članairina koja je potrebna za učinkovito praćenje i upravljanje financijama kluba
+Način provjere| Klub šalje uplatnicu svojim sportašima, te nakon što korisnici naprave uplatu, klub ima evidenciju tko je napravio uplatu za članarinu a tko nije
 Prioritet [1-5] | 3
 Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
 
 F09| Ocjenivanje sportaša
 -|-
-Zahtjev | Sustav će omogućiti trenerima da svoje igrače ocjenjuju na tjednoj bazi unosom brojčane ocjene i opcionalnog opisa. Sportaši će moći pregledati svoje dosadašnje ocjene te komentare.
-Obrazloženje| Ocjenivanje će omogučiti trenerima preaćenju napretka sportaša te dati im mogučnost pružanja povratne informacije.
+Zahtjev | Sustav će omogućiti trenerima da tjedno ocjenjuju sportaše unosom brojčane ocjene i opcionalnog opisa. Sportaši će moći pregledati svoje dosadašnje ocjene i komentare trenera.
+Obrazloženje| Ocjenjivanje sportaša omogućuje trenerima praćenje napretka članova tima te pružanje povratnih informacija koje potiču daljnji razvoj sportaša.
 Način provjere| Trener unosi brojčanu vrijednost ocjene i komentar sportašu, zatim sportaš provjerava ukoliko se povratna informacija ispravno prikazala.
 Prioritet [1-5] | 3
 Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
