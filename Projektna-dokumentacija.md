@@ -1,5 +1,5 @@
 # Plan projekta
-## *Odabrani* pristup
+## ?Odabrani? pristup
 ## Terminski plan projekta
 ## Gantogram
 ## Izračun troškova
