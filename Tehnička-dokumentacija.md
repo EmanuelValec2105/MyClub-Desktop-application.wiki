@@ -2,7 +2,7 @@
 
 ## Uvod
 
-## Opis softverskog sustava
+## Općeniti opis
 
 ## Funkcionalni zahtjevi
 
