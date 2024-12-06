@@ -52,20 +52,12 @@ Softversko rješenje namijenjeno je različitim grupama korisnika s različitim 
 
 ### Ograničenja
 
-* Zakonske i korporativne regulative:
-Poštivanje zakonskih zahtjeva za zaštitu osobnih podataka (npr. GDPR).
-Potreba za vođenjem financijske dokumentacije na način propisan zakonom (evidencija članarina, plaćanja i sl.).
-Eventualne interne politike kluba u pogledu sigurnosti, upravljanja identitetima, prava pristupa i pohrane podataka.
+* Zakonske i korporativne regulative: Poštivanje zakonskih zahtjeva za zaštitu osobnih podataka (npr. GDPR), potreba za vođenjem financijske dokumentacije na način propisan zakonom (evidencija članarina, plaćanja i sl.) te eventualne interne politike kluba u pogledu sigurnosti, upravljanja identitetima, prava pristupa i pohrane podataka.
 
-* Tehnološka i hardverska ograničenja
-   
-   * Ovisnost o dostupnoj infrastrukturi, performansama računala i kompatibilnosti s postojećim (potencijalno zastarjelim) sustavima ili platformama jer malim klubovima nisu potrebna snažna i kvalitetna računala
+* Hardverska i tehnološka ograničenja: Ograničenja performansi i dostupnosti infrastrukture (npr. serverski kapacitet, brzina internetske veze) i  mogućnost potrebe za podrškom zastarjelih sustava ili ograničenih uređaja (sporiji procesori, manje memorije, ograničena povezivost).
 
-* Integracije s drugim sustavima - Integracija s postojećim internim sustavima kluba, koji mogu biti zastarjeli, slabo dokumentirani ili teško prilagodljivi. Ovisnost o vanjskim servisima (npr. za slanje e-maila ili online plaćanja) čije promjene u API-ju ili dostupnosti mogu utjecati na rad aplikacije.
+* Integracija s drugim sustavima: Integracija s postojećim internim sustavima kluba, koji mogu biti zastarjeli, slabo dokumentirani ili teško prilagodljivi, te ovisnost o vanjskim servisima (npr. za slanje e-maila ili online plaćanja) čije promjene u API-ju ili dostupnosti mogu utjecati na rad aplikacije.
 
-
-Sigurnost i pouzdanost:
-Primjena sigurnosnih standarda, enkripcija osjetljivih podataka, mjera protiv neovlaštenog pristupa te kontinuirano testiranje i održavanje kako bi se osigurala stabilnost, dostupnost i kvalitetno korisničko iskustvo.
 
 ### Pretpostavke i ovisnosti
 
@@ -82,6 +74,10 @@ Primjena sigurnosnih standarda, enkripcija osjetljivih podataka, mjera protiv ne
    * Hoće li klub u budućnosti zahtijevati integraciju s dodatnim sustavima (npr. sustavi za online plaćanja koji mogu imati drugačije zahtjeve ili nove API-je)?
    * Postoji li mogućnost uvođenja novih modula ili značajnih funkcionalnih proširenja (npr. sustav za online prijenose utakmica, napredna analitika za treninge) koji bi zahtijevali prilagodbu postojećih zahtjeva?
    * Hoće li se u budućnosti tražiti integracija s mobilnim aplikacijama, pametnim satovima ili drugim IoT uređajima, što bi moglo promijeniti način prikupljanja i prikaza podataka te zahtjeve za sigurnost i performanse?
+
+### Ostalo
+
+Trenutno nema.
 
 ## Funkcionalni zahtjevi
 
