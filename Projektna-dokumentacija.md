@@ -4,4 +4,4 @@
 ## Zaduženja članova tima
 ## Izračun troškova
 ## Proračun i budžet projekta
-## Ponuda naručitelju
+## Ponuda naručiteljuu
