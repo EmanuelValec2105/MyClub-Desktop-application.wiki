@@ -1,4 +1,4 @@
 # O projektu
 ## Sažetak
 ## Naručitelj
-#Probjektni tim
+# Projektni tim
