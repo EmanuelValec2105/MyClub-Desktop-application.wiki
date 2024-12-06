@@ -1,0 +1,10 @@
+# Sadržaj
+1. [O projektu](https://github.com/foivz/rpp24-dcernjevi21-evalec21-fkundih21/wiki#o-projektu)
+- [Sažetak](https://github.com/org/tim/wiki#sažetak)
+- [Naručitelj](https://github.com/org/tim/wiki#naručitelj)
+2. [Projektni tim](https://github.com/org/tim/wiki#projektni-tim)
+## [Plan projekta](https://github.com/org/tim/wiki/Projektna-dokumentacija)
+1. [Metodološki pristup](https://github.com/org/tim/wiki/Projektna-dokumentacija#metodolo%C5%A1ki-pristup)
+2. [Terminski plan projekta](https://github.com/org/tim/wiki/Projektna-dokumentacija#terminski-plan-projekta)
+3. [Gantogram](https://github.com/org/tim/wiki/Projektna-dokumentacija#gantogram)
+4. [Izračun troškova](https://github.com/org/tim/wiki/Projektna-dokumentacija#izra%C4%8Dun-tro%C5%A1kova)
