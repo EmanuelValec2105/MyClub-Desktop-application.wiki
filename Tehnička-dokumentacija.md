@@ -14,7 +14,7 @@ Ova aplikacija pod nazivom "MyClub" (naziv koji će se koristiti u ostatku dokum
 
 Sportski klubovi često imaju problema s učinkovitim upravljanjem rasporedima treninga, komunikacijom između trenera i sportaša, vođenjem evidencije dolazaka, članarina i financijskih izvještaja. Ručno vođenje ovih zadataka može biti dugotrajno i sklono greškama, a često nedostaje i centralizirani sustav koji omogućuje svim korisnicima (sportašima, trenerima, upravi) jednostavan pregled i upravljanje ključnim informacijama u realnom vremenu poput MyClub.
 
-### Funkcije proizvoda 
+### Funkcije proizvoda
 
 Glavne funkcije softverskog rješenja:
 
@@ -27,6 +27,61 @@ Glavne funkcije softverskog rješenja:
 * Upravljanje službenim utakmicama (pregled, zakazivanje, odgađanje)
 * Izrada izvještaja za utakmice (evidencija rezultata, performansa igrača, broj kartona)
 * Ocjenjivanje sportaša i praćenje napretka
+
+### Karakteristike korisnika
+
+Softversko rješenje namijenjeno je različitim grupama korisnika s različitim ulogama unutar sportskog kluba:
+
+* Administratori
+
+  *  Glavne odgovornosti: Upravljanje podacima o trenerima, članarinama i financijama kluba.
+  * Razina tehničke pismenosti: Srednja do visoka.
+  * Učestalost korištenja: Redovito.
+
+* Treneri
+
+  * Glavne odgovornosti: Organizacija i praćenje treninga, evidencija dolazaka, praćenje rezultata i ocjenjivanje sportaša.
+  * Razina tehničke pismenosti: Osnovna do srednja.
+  * Učestalost korištenja: Redovito tijekom treninga i natjecanja.
+
+* Sportaši
+
+  * Glavne odgovornosti: Pregled osobnih podataka, potvrda dolazaka na treninge, pregled ocjena i rezultata.
+  * Razina tehničke pismenosti: Osnovna
+  * Učestalost korištenja: Povremeno, ovisno o rasporedu treninga i događanja.
+
+### Ograničenja
+
+* Zakonske i korporativne regulative:
+Poštivanje zakonskih zahtjeva za zaštitu osobnih podataka (npr. GDPR).
+Potreba za vođenjem financijske dokumentacije na način propisan zakonom (evidencija članarina, plaćanja i sl.).
+Eventualne interne politike kluba u pogledu sigurnosti, upravljanja identitetima, prava pristupa i pohrane podataka.
+
+* Tehnološka i hardverska ograničenja
+   
+   * Ovisnost o dostupnoj infrastrukturi, performansama računala i kompatibilnosti s postojećim (potencijalno zastarjelim) sustavima ili platformama jer malim klubovima nisu potrebna snažna i kvalitetna računala
+
+* Integracije s drugim sustavima - Integracija s postojećim internim sustavima kluba, koji mogu biti zastarjeli, slabo dokumentirani ili teško prilagodljivi. Ovisnost o vanjskim servisima (npr. za slanje e-maila ili online plaćanja) čije promjene u API-ju ili dostupnosti mogu utjecati na rad aplikacije.
+
+
+Sigurnost i pouzdanost:
+Primjena sigurnosnih standarda, enkripcija osjetljivih podataka, mjera protiv neovlaštenog pristupa te kontinuirano testiranje i održavanje kako bi se osigurala stabilnost, dostupnost i kvalitetno korisničko iskustvo.
+
+### Pretpostavke i ovisnosti
+
+* Pretpostavke
+
+   * Pretpostavlja se da neće doći do značajnih zakonskih promjena koje bi utjecale na način vođenja evidencije članarina, evidencije sportskih rezultata ili evidencije osobnih podataka članova kluba.
+   * Pretpostavlja se da trenutačni način komunikacije (e-mail) i korišteni API-ji (npr. za slanje emailova ili integracije s kalendarima) neće prestati 
+   s radom niti se bitno promijeniti u bliskoj budućnosti.
+   * Pretpostavlja se da će sve uobičajene tehnološke platforme (operacijski sustavi, preglednici, uređaji) biti podržane bez potrebe za značajnim izmjenama u zahtjevima.
+
+* Ovisnosti
+
+   * Što će se dogoditi ako dođe do promjene u zakonskoj regulativi (npr. novi GDPR zahtjevi, drugačiji propisi o vođenju sportske dokumentacije) koja bi mogla uvjetovati prilagodbu zahtjeva ili načina vođenja evidencije?
+   * Hoće li klub u budućnosti zahtijevati integraciju s dodatnim sustavima (npr. sustavi za online plaćanja koji mogu imati drugačije zahtjeve ili nove API-je)?
+   * Postoji li mogućnost uvođenja novih modula ili značajnih funkcionalnih proširenja (npr. sustav za online prijenose utakmica, napredna analitika za treninge) koji bi zahtijevali prilagodbu postojećih zahtjeva?
+   * Hoće li se u budućnosti tražiti integracija s mobilnim aplikacijama, pametnim satovima ili drugim IoT uređajima, što bi moglo promijeniti način prikupljanja i prikaza podataka te zahtjeve za sigurnost i performanse?
 
 ## Funkcionalni zahtjevi
 
