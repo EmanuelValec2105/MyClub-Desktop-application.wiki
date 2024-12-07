@@ -13,7 +13,9 @@ Emanuel Valec | evalec21@student.foi.hr | 0016156391 | evalec21
 Fran Kundih | fkundih21@student.foi.hr | 0016153545  | fkundih21
 
 # 3. Plan projekta
-## 3.1. Fazni pristup
+## 3.1. Metodološki pristup pristup
+Za razvoj aplikacije odabran je **vodopadni pristup**, koji osigurava linearan tijek razvoja uz jasno definirane faze projekta. Ovaj pristup omogučava detaljnu analizu i dizajn zahtjeva prije njihove implementacije ..........................
+
 ## 3.2. Terminski plan projekta
 ## 3.3. Zaduženja članova tima
 ## 3.4. Izračun troškova
