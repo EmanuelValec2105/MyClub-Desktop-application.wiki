@@ -140,10 +140,10 @@ Način provjere| Klub šalje uplatnicu svojim sportašima, te nakon što korisni
 Prioritet [1-5] | 3
 Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
 
-F07| Upravljanje utakmicama i treninzima
+F07| Upravljanje utakmicama
 -|-
-Zahtjev | Sustav će omogućiti autoriziranim korisnicima (trenerima) pregled, zakazivanje i odgodu utakmica i treninga.
-Obrazloženje| Treneri vode momčad te oni određuju termine treninga i trenerova dužnost je unos utakmica u sustav. Moraju imati mogućnost uvida u zakazane treninge i utakmice da znaju dalje planirati. Ukoliko je pre malo igrača ili je trener spriječen mora mu biti omogućeno da može odgoditi trening ili utakmicu. Sportašima će se automatski slati e-mail ukoliko trener zakaže ili odgodi trening ili utakmicu da bi bili pravovremeno informirani.
+Zahtjev | Sustav će omogućiti autoriziranim korisnicima (trenerima) pregled, zakazivanje i odgodu utakmica.
+Obrazloženje| Treneri vode momčad te oni uređuju termine utakmica i trenerova dužnost je unos utakmica u sustav. Moraju imati mogućnost uvida u zakazane utakmice da znaju dalje planirati. Ukoliko je pre malo igrača ili je trener spriječen mora mu biti omogućeno da može odgoditi utakmicu. Sportašima će se automatski slati e-mail ukoliko trener zakaže ili odgodi utakmicu da bi bili pravovremeno informirani.
 Način provjere| Ako trener zakaže ili odgodi utakmicu, promjena će biti zabilježena u sustavu, a korisnici će dobiti obavijest putem e-maila. Nakon odgode, status utakmice će biti vidljiv kao "odgođeno". Sportaši će moći pregledati sve nadolazeće i odgođene utakmice.
 Prioritet [1-5] | 5
 Izvor / Porijeklo| Specifikacija projekta, Dominik Černjević
