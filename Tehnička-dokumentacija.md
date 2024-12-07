@@ -169,7 +169,9 @@ Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
 ### 5.4.1. Izgled softvera
 
 ****NZ-1**** - Sustav će omogućiti interakciju s korisnikom preko grafičkog sučelja.
+
 ****NZ-2**** - Sustav će omogućiti izmjenu između svijetlog načina rada boja te tamnog načina rada boja.
+
 ****NZ-3**** - Sustav će pratiti korporativan stil sučelja.
 
 ### 5.4.2. Upotrebljivost softvera
@@ -179,17 +181,21 @@ Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
 ### 5.4.3. Performanse softvera
 
 ****NZ-5**** - Sustav će biti dostupan kroz cijelu godinu u bilo koje doba dana.
+
 ****NZ-6**** - Sustav će moći koristiti velik broj osoba istovremeno.
 
 ### 5.4.4. Izvođenje softvera i okruženje
 
 ****NZ-7**** - Sustav će raditi na računalima s instaliranim Windows 10 i Windows 11 operacijskim sustavom.
+
 ****NZ-8**** - Sustav treba moći raditi s Google-ovim E-mail poslužiteljem.
 
 ### 5.4.5. Sigurnost i privatnost
 
 ****NZ-9**** - Sustav mora imati integriranu zaštitu od vanjskih napada na podatke.
-****NZ-10**** - Sustav će baratati podatcima korisnika u skladu s odredbama GDPR-a
+
+****NZ-10**** - Sustav će baratati podatcima korisnika u skladu s odredbama GDPR-a.
+
 ****NZ-11**** - Sustav će zabraniti međusobni pregled zahtjeva.
 
 ### 5.4.1. Izgled softvera
