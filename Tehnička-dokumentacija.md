@@ -71,23 +71,11 @@ Softversko rješenje namijenjeno je različitim grupama korisnika s različitim 
 
 ### 5.2.5. Pretpostavke i ovisnosti
 
-* Pretpostavke
-
-   * Pretpostavlja se da neće doći do značajnih zakonskih promjena koje bi utjecale na način vođenja evidencije članarina, evidencije sportskih rezultata ili evidencije osobnih podataka članova kluba.
-   * Pretpostavlja se da trenutačni način komunikacije (e-mail) i korišteni API-ji (npr. za slanje emailova ili integracije s kalendarima) neće prestati 
-   s radom niti se bitno promijeniti u bliskoj budućnosti.
-   * Pretpostavlja se da će sve uobičajene tehnološke platforme (operacijski sustavi, preglednici, uređaji) biti podržane bez potrebe za značajnim izmjenama u zahtjevima.
-
-* Ovisnosti
-
-   * Što će se dogoditi ako dođe do promjene u zakonskoj regulativi (npr. novi GDPR zahtjevi, drugačiji propisi o vođenju sportske dokumentacije) koja bi mogla uvjetovati prilagodbu zahtjeva ili načina vođenja evidencije?
-   * Hoće li klub u budućnosti zahtijevati integraciju s dodatnim sustavima (npr. sustavi za online plaćanja koji mogu imati drugačije zahtjeve ili nove API-je)?
-   * Postoji li mogućnost uvođenja novih modula ili značajnih funkcionalnih proširenja (npr. sustav za online prijenose utakmica, napredna analitika za treninge) koji bi zahtijevali prilagodbu postojećih zahtjeva?
-   * Hoće li se u budućnosti tražiti integracija s mobilnim aplikacijama, pametnim satovima ili drugim IoT uređajima, što bi moglo promijeniti način prikupljanja i prikaza podataka te zahtjeve za sigurnost i performanse?
+Ne očekujemo značajne zakonske promjene koje bi zahtijevale drukčije vođenje članarina, sportskih rezultata ili osobnih podataka, niti se predviđa da će postojeća e-mail komunikacija i korišteni API-ji (npr. za slanje obavijesti putem e-maila) uskoro prestati funkcionirati ili se bitno mijenjati. Također, pretpostavlja se da će uobičajeni operacijski sustavi, preglednici i uređaji nastaviti raditi bez potrebe za posebnim prilagodbama. Ipak, ako bi došlo do promjena u zakonskoj regulativi (npr. novi GDPR zahtjevi), ako bi klub u budućnosti želio integraciju s dodatnim sustavima (npr. online plaćanja) ili ako bi se ukazala potreba za novim modulima i proširenjima (poput prijenosa utakmica uživo ili napredne analitike treninga), to bi moglo dovesti do potrebe za prilagodbama postojećih zahtjeva i funkcionalnosti aplikacije.
 
 ### 5.2.6. Ostalo
 
-Trenutno nema.
+Nema potrebe
 
 ## 5.3. Funkcionalni zahtjevi
 
@@ -144,6 +132,9 @@ Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
 ## 5.4. Nefunkcionalni zahtjevi
 
 ### 5.4.1. Izgled softvera
+
+
+
 ### 5.4.2. Upotrebljivost softvera
 ### 5.4.3. Performanse softvera
 ### 5.4.4. Izvođenje softvera i okruženje
