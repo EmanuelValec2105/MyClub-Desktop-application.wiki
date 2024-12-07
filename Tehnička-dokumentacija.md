@@ -2,6 +2,8 @@
 
 ## 1.1. Uvod
 
+[Emanuel Valec]
+
 ### 1.1.1. Svrha
 
 Svrha ovog dokumenta je pružiti jasno definiranu specifikaciju zahtjeva za softversko rješenje namijenjeno upravljanju sportskim klubom. Dokument je namijenjen svim sudionicima projekta, uključujući tim za razvoj, naručitelja te korisnike sustava (administratore, trenere i članove kluba). Njegov cilj je osigurati razumijevanje svih funkcionalnosti i ograničenja sustava kako bi se olakšala implementacija, testiranje i korištenje rješenja. Dokument služi kao temelj za dizajn, razvoj i testiranje aplikacije.
@@ -25,6 +27,8 @@ https://elf.foi.hr/pluginfile.php/195419/mod_resource/content/2/Smjernice%20za%2
 ### 1.1.5. Struktura dokumenta
 
 ## 1.2. Općeniti opis
+
+[Emanuel Valec]
 
 ### 1.2.1. Perspektiva proizvoda
 
