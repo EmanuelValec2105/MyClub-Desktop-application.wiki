@@ -87,6 +87,15 @@ Način provjere| Kod registracije korisnik ispunjava podatke te šalje zahtjev z
 Prioritet [1-5] | 1
 Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
 
+F02| Unos i uređivanje profila sportaša i trenera
+-|-
+Zahtjev | Sustav će omogućiti autoriziranim korisnicima izmjenu svojeg profila, odnosno mijenjanje svoje slike, adrese elektroničke pošte i lozinke s kojom se prijavljuju u sustav. Osim toga biti će im prikazan popis svojih zadnjih 10 prijava u sustav. 
+Obrazloženje| Korisnici moraju imati mogućnost ažuriranja navedenih podataka u slučaju da više ne žele koristiti navedenu adresu elektroničke pošte i lozinku kao i profilnu sliku, a popis zadnjih 10 prijava im omogućuje da raspoznaju prijave koje nisu njihove te da onda poduzmu konkretne radnje zaštite korisničkog računa.
+Način provjere| Kod izmjene lozinke ukoliko ispunjava tražene uvjete korisnik dobiva potvrdu izmjene lozinke na svoj e-mail, te kod sljedeće prijave se može prijaviti s novom lozinkom, dok ako unese staru sustav obavijesti korisnika da nije valjana lozinka. Isto vrijedi i za izmjenu adrese elektroničke pošte - dobije e-mail i mora potvrditi izmjenu. Popis zadnih 10 prijava se ažurira svakom novom prijavom, ako je nova obavljena nova prijava korisnik ju vidi na popisu.
+Prioritet [1-5] | 2
+Izvor / Porijeklo| Specifikacija projekta, Dominik Černjević
+
+
 F03| Upravljanje terminima treninga
 -|-
 Zahtjev | Sustav će omogućiti autoriziranim korisnicima (trenerima) pregled postojećih treninga, izradu novog treninga i odgodu treninga.
@@ -94,6 +103,14 @@ Obrazloženje| Treneri moraju imati navedene mogućnosti kako bi korisnici imali
 Način provjere| Nakon uspješno unesenog treninga u sustav, novi trening se pojavljuje u rasporedu. Svim korisnicima se šalje obavijest o novom treningu na mail. Isti vrijedi i za brisanje, nakon uspješnog brisanja treninga, trening se briše iz rasporeda i svim korisnicima se šalje mail o obrisanom treningu.
 Prioritet [1-5] | 2
 Izvor / Porijeklo| Specifikacija projekta, Emanuel Valec
+
+F04| Pregled treninga i potvrda dolaska
+-|-
+Zahtjev | Sustav će omogućiti autoriziranim korisnicima pregled svih prošlih i nadolazećih treninga i utakmica. Osim toga, sustav će omogućiti korisnicima da potvrde svoj dolazak ili nedolazak na trening i utakmicu.
+Obrazloženje| Korisnici moraju imati uvid u nadolazeće treninge i utakmice kako bi mogli isplanirati vrijeme i doći na trening ili utakmicu. Također, korisnici moraju definirati da li dolaze tako da treneri znaju kojim će brojem igrača raspolagati na treningu te se tako prilagoditi za kreiranje vježbi na treningu i da znaju koje igrače imaju na raspolaganju na utakmici da bi mogli sastaviti kadar.
+Način provjere| Pod nadolazećim treninzima trening će biti prikazan ukoliko je isti zakazan, a pod prošlim treninzima biti će prikazani oni koji su bili zakazani za datume u prošlosti. Ukoliko postoji trening koji se tek treba odraditi, korisnik će moći staviti da li dolazi ili ne dolazi na trening. Isto vrijedi i za utakmice.
+Prioritet [1-5] | 5
+Izvor / Porijeklo| Specifikacija projekta, Dominik Černjević
 
 F05| Evidencija dolazaka
 -|-
@@ -110,6 +127,14 @@ Obrazloženje| Klub će imati pristup evidenciji članarina koja je potrebna za 
 Način provjere| Klub šalje uplatnicu svojim sportašima, te nakon što korisnici naprave uplatu, klub ima evidenciju tko je napravio uplatu za članarinu a tko nije
 Prioritet [1-5] | 3
 Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
+
+F07| Upravljanje utakmicama
+-|-
+Zahtjev | Sustav će omogućiti autoriziranim korisnicima (trenerima) pregled, zakazivanje i odgodu utakmica.
+Obrazloženje| Treneri vode momčad te oni određuju termine treninga i trenerova dužnost je unos utakmica u sustav. Moraju imati mogućnost uvida u zakazane treninge i utakmice da znaju dalje planirati. Ukoliko je pre malo igrača ili je trener spriječen mora mu biti omogućeno da može odgoditi trening ili utakmicu. Sportašima će se automatski slati e-mail ukoliko trener zakaže ili odgodi trening ili utakmicu da bi bili pravovremeno informirani.
+Način provjere| Ako trener zakaže ili odgodi utakmicu, promjena će biti zabilježena u sustavu, a korisnici će dobiti obavijest putem e-maila. Nakon odgode, status utakmice će biti vidljiv kao "odgođeno". Sportaši će moći pregledati sve nadolazeće i odgođene utakmice.
+Prioritet [1-5] | 5
+Izvor / Porijeklo| Specifikacija projekta, Dominik Černjević
 
 F08| Izrada izvještaja sa utakmice
 -|-
