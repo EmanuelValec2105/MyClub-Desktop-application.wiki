@@ -202,14 +202,6 @@ Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
 
 ****NZ-11**** - Sustav će zabraniti međusobni pregled zahtjeva.
 
-### 5.4.1. Izgled softvera
-
-
-
-### 5.4.2. Upotrebljivost softvera
-### 5.4.3. Performanse softvera
-### 5.4.4. Izvođenje softvera i okruženje
-### 5.4.5. Sigurnost i privatnost
 
 ## 5.5. Skice zaslona
 
