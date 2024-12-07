@@ -142,9 +142,9 @@ Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
 
 F07| Upravljanje utakmicama
 -|-
-Zahtjev | Sustav će omogućiti autoriziranim korisnicima (trenerima) pregled, zakazivanje i odgodu utakmica.
-Obrazloženje| Treneri vode momčad te oni uređuju termine utakmica i trenerova dužnost je unos utakmica u sustav. Moraju imati mogućnost uvida u zakazane utakmice da znaju dalje planirati. Ukoliko je pre malo igrača ili je trener spriječen mora mu biti omogućeno da može odgoditi utakmicu. Sportašima će se automatski slati e-mail ukoliko trener zakaže ili odgodi utakmicu da bi bili pravovremeno informirani.
-Način provjere| Ako trener zakaže ili odgodi utakmicu, promjena će biti zabilježena u sustavu, a korisnici će dobiti obavijest putem e-maila. Nakon odgode, status utakmice će biti vidljiv kao "odgođeno". Sportaši će moći pregledati sve nadolazeće i odgođene utakmice.
+Zahtjev | Sustav će omogućiti autoriziranim korisnicima (trenerima) pregled, zakazivanje i odgodu utakmica kao i dodavanje događaja na utakmicama.
+Obrazloženje| Treneri vode momčad te oni uređuju termine utakmica i trenerova dužnost je unos utakmica u sustav. Moraju imati mogućnost uvida u zakazane utakmice da znaju dalje planirati. Ukoliko je pre malo igrača ili je trener spriječen mora mu biti omogućeno da može odgoditi utakmicu. Sportašima će se automatski slati e-mail ukoliko trener zakaže ili odgodi utakmicu da bi bili pravovremeno informirani. Također, trener će upisivati informacije sa utakmice (broj golova, kartone i napomenu).
+Način provjere| Ako trener zakaže ili odgodi utakmicu, promjena će biti zabilježena u sustavu, a korisnici će dobiti obavijest putem e-maila. Nakon odgode, status utakmice će biti vidljiv kao "odgođeno". Sportaši će moći pregledati sve nadolazeće i odgođene utakmice. Nakon što trener doda podatke o događajima, ažurira se pogled detalja sa utakmice svim korisnicima.
 Prioritet [1-5] | 5
 Izvor / Porijeklo| Specifikacija projekta, Dominik Černjević
 
