@@ -207,6 +207,33 @@ Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
 
 # 6. Dizajn softverskog sustava
 
+## 6.2. FZ-02 | Unos i uređivanje profila sportaša i trenera
+
+### 6.2.1. Detaljna specifikacija unosa i uređivanja profila sportaša i trenera
+### 6.2.2. Dijagram slučaja
+### 6.2.3. Dijagram slijeda
+### 6.2.4. Dijagram aktivnosti
+### 6.2.5. Dijagram klasa
+
+
+## 6.4. FZ-04 | Pregled treninga, utakmica i potvrda dolaska
+
+### 6.4.1. Detaljna specifikacija pregleda treninga, utakmica i potvrda dolazaka
+### 6.4.2. Dijagram slučaja
+### 6.4.3. Dijagram slijeda
+### 6.4.4. Dijagram aktivnosti
+### 6.4.5. Dijagram klasa
+
+
+## 6.7. FZ-07 | Upravljanje utakmicama
+
+
+### 6.7.1. Detaljna specifikacija upravljanjem utakmica
+### 6.7.2. Dijagram slučaja
+### 6.7.3. Dijagram slijeda
+### 6.7.4. Dijagram aktivnosti
+### 6.7.4. Dijagram klasa
+
 ## Arhitektura sustava
 
 ## Detaljna specifikacija slučajeva korištenja
