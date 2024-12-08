@@ -213,7 +213,7 @@ Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
 
 Naziv | Opis
 -|-
-Kratki opis | 
+Kratki opis | Korisnici mogu izmijeniti svoj profil promjenom profilne slike, izmjenom adrese elektroničke pošte i lozinke.
 Sudionici | Korisnik
 Okidač | Korisnik traži izmjenu profila
 Preduvjet | Korisnik je prijavljen u aplikaciju
@@ -228,6 +228,11 @@ Alternativni proces | A <br> (1-2) Kao i standardni proces <br> (3) Korisnik upi
 ### 6.2.3. Dijagram slijeda
 ### 6.2.4. Dijagram aktivnosti
 ### 6.2.5. Dijagram klasa
+### 6.2.6. Dijagram podataka
+
+![f02](https://github.com/user-attachments/assets/b555b0b6-99e4-4006-a0af-9335a20199c1)
+
+
 
 
 ## 6.4. FZ-04 | Pregled treninga, utakmica i potvrda dolaska
@@ -248,10 +253,14 @@ Alternativni proces | A <br> (1-3) Kao i standardni proces. <br> (4) Korisnik po
 ### 6.4.3. Dijagram slijeda
 ### 6.4.4. Dijagram aktivnosti
 ### 6.4.5. Dijagram klasa
+### 6.4.6. Dijagram podataka
+
+![f04](https://github.com/user-attachments/assets/e9e57463-0426-4117-bd23-42eca868039e)
+
+
 
 
 ## 6.7. FZ-07 | Upravljanje utakmicama
-
 
 ### 6.7.1. Detaljna specifikacija upravljanjem utakmica
 
@@ -270,9 +279,26 @@ Alternativni proces | A <br> (1-3) Kao i standardni proces. <br> (4a) Trener uno
 ### 6.7.2. Dijagram slučaja
 ### 6.7.3. Dijagram slijeda
 ### 6.7.4. Dijagram aktivnosti
-### 6.7.4. Dijagram klasa
+### 6.7.5. Dijagram klasa
+### 6.7.6. Dijagram podataka
+
+![f07](https://github.com/user-attachments/assets/2edd626f-fab3-489e-afa0-a711ec75fd41)
+
+
 
 ## Arhitektura sustava
+
+[Dominik Černjević]
+
+![arhitektura](https://github.com/user-attachments/assets/ee5c1f9c-7ed3-4241-ade9-4dd58b849951)
+
+## Kompletan model podataka (ERA model)
+
+[svi članovi]
+
+![era](https://github.com/user-attachments/assets/6d1b0500-3180-4020-b281-e4b61ce950a8)
+
+
 
 ## Detaljna specifikacija slučajeva korištenja
 
