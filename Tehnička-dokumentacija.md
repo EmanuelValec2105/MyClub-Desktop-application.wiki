@@ -81,15 +81,15 @@ Softversko rješenje namijenjeno je različitim grupama korisnika s različitim 
 * Integracija s drugim sustavima: Integracija s postojećim internim sustavima kluba, koji mogu biti zastarjeli, slabo dokumentirani ili teško prilagodljivi, te ovisnost o vanjskim servisima (npr. za slanje e-maila ili online plaćanja) čije promjene u API-ju ili dostupnosti mogu utjecati na rad aplikacije.
 
 
-### 1.2.5. Pretpostavke i ovisnosti
+### 5.2.5. Pretpostavke i ovisnosti
 
 Ne očekujemo značajne zakonske promjene koje bi zahtijevale drukčije vođenje članarina, sportskih rezultata ili osobnih podataka, niti se predviđa da će postojeća e-mail komunikacija i korišteni API-ji (npr. za slanje obavijesti putem e-maila) uskoro prestati funkcionirati ili se bitno mijenjati. Također, pretpostavlja se da će uobičajeni operacijski sustavi, preglednici i uređaji nastaviti raditi bez potrebe za posebnim prilagodbama. Ipak, ako bi došlo do promjena u zakonskoj regulativi (npr. novi GDPR zahtjevi), ako bi klub u budućnosti želio integraciju s dodatnim sustavima (npr. online plaćanja) ili ako bi se ukazala potreba za novim modulima i proširenjima (poput prijenosa utakmica uživo ili napredne analitike treninga), to bi moglo dovesti do potrebe za prilagodbama postojećih zahtjeva i funkcionalnosti aplikacije.
 
-### 1.2.6. Ostalo
+### 5.2.6. Ostalo
 
 Nema potrebe
 
-## 1.3. Funkcionalni zahtjevi
+## 5.3. Funkcionalni zahtjevi
 
 F01| Registracija / Prijava
 -|-
