@@ -90,24 +90,14 @@ Ne očekujemo značajne zakonske promjene koje bi zahtijevale drukčije vođenje
 Nema potrebe
 
 ## 1.3. Funkcionalni zahtjevi
-### FZ01 Prijava i registracija
-FZ01| Registracija / Prijava
+
+F01| Registracija / Prijava
 -|-
 Zahtjev | Sustav će omogućiti registraciju i prijavu korisnika uz unos e-mail adrese, lozinke i kratkog opisa korisnika. Klub će odlučiti o primitku ili odbijanju upisa, a primljeni korisnici će se prijavljivati pomoću e-mail adrese i lozinke.
 Obrazloženje| Registracija je potrebna kako bi samo ovlašteni korisnici mogli pristupiti sustavu te podacima, a klub može kontrolirati tko je primljen u aplikaciju.
 Način provjere| Kod registracije korisnik ispunjava podatke te šalje zahtjev za registraciju. Nakon što je zahtjev odobren, korisnik se prijavljuje pomoću odabrane e-mail adrese i lozinke.
 Prioritet [1-5] | 1
 Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
-
-
-#### Dijagram Podataka
-![DijagramPodatakaF01](https://github.com/user-attachments/assets/ea4115d1-8693-4c24-8f3a-1d2050a4f0a3)
-
-
-#### Dijagram Klasa
-![DijagramKlasaF01](https://github.com/user-attachments/assets/92291e1f-fb5c-4c30-99be-80e2ecbca455)
-
-
 
 F02| Unos i uređivanje profila sportaša i trenera
 -|-
@@ -120,9 +110,9 @@ Izvor / Porijeklo| Specifikacija projekta, Dominik Černjević
 
 F03| Upravljanje terminima treninga
 -|-
-Zahtjev | Sustav će omogućiti autoriziranim korisnicima (trenerima) pregled postojećih treninga, izradu novog treninga i odgodu treninga.
-Obrazloženje| Treneri moraju imati navedene mogućnosti kako bi korisnici imali ažuran raspored treninga u svakom trenutku. 
-Način provjere| Nakon uspješno unesenog treninga u sustav, novi trening se pojavljuje u rasporedu. Svim korisnicima se šalje obavijest o novom treningu na mail. Isti vrijedi i za brisanje, nakon uspješnog brisanja treninga, trening se briše iz rasporeda i svim korisnicima se šalje mail o obrisanom treningu.
+Zahtjev | Sustav će omogućiti autoriziranim korisnicima (trenerima) pregled, dodavanje, brisanje i odgodu postojećih treninga i utakmica.
+Obrazloženje| Treneri moraju imati navedene mogućnosti kako bi korisnici imali ažuran raspored u svakom trenutku. 
+Način provjere| Nakon uspješno unesese aktivnosti u sustav, nova aktivnost se pojavljuje u rasporedu. Svim korisnicima se šalje obavijest o novo dodanoj aktivnosti na mail. Isti vrijedi i za brisanje, nakon uspješnog brisanja aktivnosti, ista se briše iz rasporeda i svim korisnicima se šalje mail o obrisanoj aktivnosti.
 Prioritet [1-5] | 2
 Izvor / Porijeklo| Specifikacija projekta, Emanuel Valec
 
@@ -142,8 +132,6 @@ Način provjere| Nakon uspješne evidencije dolaska, na korisnikovom profilu se 
 Prioritet [1-5] | 3
 Izvor / Porijeklo| Specifikacija projekta, Emanuel Valec
 
-
-### FZ06 Evidencija članarina i plačanja
 F06| Evidencija članarina i plaćanja
 -|-
 Zahtjev | Sustav će omogućiti klubu vođenje evidencije o plaćenim i neplaćenim članarinama te ostalim troškovima.
@@ -151,12 +139,6 @@ Obrazloženje| Klub će imati pristup evidenciji članarina koja je potrebna za 
 Način provjere| Klub šalje uplatnicu svojim sportašima, te nakon što korisnici naprave uplatu, klub ima evidenciju tko je napravio uplatu za članarinu a tko nije
 Prioritet [1-5] | 3
 Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
-#### Dijagram Klasa
-![Class Diagram1](https://github.com/user-attachments/assets/1e7de06b-8342-43b3-bfc6-903b25b1e61d)
-
-#### Dijagram Podataka
-![image](https://github.com/user-attachments/assets/95de1890-e3f4-491c-9f24-18245ae57b42) 
-
 
 F07| Upravljanje utakmicama
 -|-
@@ -251,7 +233,28 @@ Alternativni proces | A <br> (1-2) Kao i standardni proces <br> (3) Korisnik upi
 ![f02](https://github.com/user-attachments/assets/b555b0b6-99e4-4006-a0af-9335a20199c1)
 
 
+## 6.3. FZ-03 | Upravljanje terminima treninga i utakmica
+### 6.3.1. Detaljna specifikacija upravljanja terminima treninga i utakmica
 
+Naziv | Opis
+-|-
+Kratki opis | Treneri mogu pregledati sve aktivne termine treninga i utakmica, dodavati, brisati i mijenjati iste.
+Sudionici | Autorizirani korisnik (trener)
+Okidač | Trener otvara formu rasporeda treninga i utakmica.
+Preduvjet | Trener je prijavljen u aplikaciju.
+Stanje nakon uspješnog izvršenja | Otvorena forma s prikazom rasporeda, ukoliko je nakon toga mijenjao raspored, prikazuje mu se ažuriran raspored.
+Iznimke | Kod dodavanja ili promjene treninga ili utakmice nisu uneseni svi podaci ili je unesen datum iz prošlosti.
+Stanje sustava nakon pojave iznimke | Aplikacija javlja grešku i zahtijeva ispravan unos podataka.
+Standardni proces | **Dodavanje:** <br> (1) Trener otvara formu rasporeda treninga i utakmica. <br> (2) Trener pritišće na gumb "Dodaj". <br> (3) Trener popunjava formu s potrebnim podacima. (4) Trener pritišće gumb za spremanje. <br> (5) Sustav pohranjuje promjene <br> (6) U rasporedu je vidljiv dodani termin. <br> **Mijenjanje:** <br> (1) Trener otvara formu rasporeda treninga i utakmica. <br> (2) Trener odabire željeni termin u rasporedu. <br> (3) Trener pritišće na gumb "Izmjeni". <br> (4) Trener mijenja željene podatke u formi. <br> (5) Trener pritišće gumb za spremanje. <br> (6) Sustav pohranjuje promjene <br> (7) U rasporedu su vidljive promjene termina. <br> **Brisanje:** <br> (1) Trener otvara formu rasporeda treninga i utakmica. <br> (3) Trener odabire željeni termin u rasporedu. <br> (3) Trener pritišće na gumb "Dodaj". <br> (4) Otvara se dijaloški okvir: "Jeste li sigurni da želite obrisati?". <br> (5) Trener potvrđuje brisanje. <br> (6) Sustav briše termin iz rasporeda. <br> (7) U rasporedu više nije vidljiv obrisani termin.
+Alternativni proces | **Dodavanje:** <br> (1-2) Kao i standardni proces <br> (3) Korisnik ne unosi sve podatke ili unosi datum iz prošlosti. <br> (4) Kao i standardni proces <br> (5) Sustav javlja poruku o grešci. <br> **Mijenjanje:** <br> (1-2) Kao i standardni proces <br> (3) Korisnik briše i ostavlja prazna polja ili mijenja datum u datum iz prošlosti. <br> (4) Kao i standardni proces <br> (5) Sustav javlja poruku o grešci.
+
+### 6.3.2. Dijagram podataka
+
+### 6.3.3. Dijagram klasa
+
+### 6.3.4. Dijagram slijeda
+
+### 6.3.5. Dijagram aktivnosti
 
 ## 6.4. FZ-04 | Pregled treninga, utakmica i potvrda dolaska
 
