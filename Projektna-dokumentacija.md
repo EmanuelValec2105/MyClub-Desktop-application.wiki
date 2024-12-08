@@ -1,4 +1,7 @@
+# Projektna dokumentacija
+_Autor: Fran Kundih_
 # 1. O projektu
+
 
 Ova aplikacija pokriva domenu upravljanja sportskim klubovima i omogućuje lakšu organizaciju, komunikaciju i praćenje sportskih aktivnosti unutar kluba. Ona olakšava rad sportskim trenerima, sportašima, kao i upravi kluba kroz digitalizaciju administrativnih zadataka, poput vođenja termina treninga, statistika momčadi, evidencije dolazaka i praćenja članarina.
 
@@ -26,7 +29,7 @@ Implementacija | Razvoj aplikacije prema izrađenoj dokumentaciji | 15.1.2024.
 
 ## 3.3. Zaduženja članova tima
 Ime i prezime | E-mail adresa (FOI) | JMBAG | Github korisničko ime | Odgovornost
-------------  | ------------------- | ----- | ---------------------
+------------  | ------------------- | ----- | --------------------- | -
 Dominik Černjević | dcernjevi21@student.foi.hr | 0016155459 | dcernjevi21 | Uređivanje profila sportaša i trenera, upravljanje utakmicama, pregled treninga, utakmica i potvrda dolazaka
 Emanuel Valec | evalec21@student.foi.hr | 0016156391 | evalec21 | Upravljanje terminima treninga, evidencija dolazaka, izrada izvještaja sa utakmice
 Fran Kundih | fkundih21@student.foi.hr | 0016153545  | fkundih21 | Autentifikacija korisnika, evidencija plačanja članarina, ocijenivanje sportaša
