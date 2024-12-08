@@ -66,8 +66,7 @@ Ukupno bez PDV-a: 1,000 €
 PDV (25%): 250 €
 Za platiti: 1,250 €
 
-Posebna ponuda za prve klijente: Svim klubovima koji kupe licencu u prvih šest mjeseci od lansiranja aplikacije nudimo 20% popusta na licencu i prvih mjesec dana besplatnog održavanja.
-
+[Detaljna Ponuda - PDF](https://github.com/user-attachments/files/18054247/MYCLUB-ponuda.pdf)
 
 # 4. Izvješća o provedbi
 _TODO : Raditi će se tokom implementacije aplikacije_
