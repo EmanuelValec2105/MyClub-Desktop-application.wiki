@@ -208,7 +208,7 @@ Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
 # 6. Dizajn softverskog sustava
 
 ## 6.1. FZ-01 | Prijava i registracija
-
+[Fran Kundih]
 ### 6.1.1. Detaljna specifikacija dizajna prijave i registracije
 
 | **Naziv**                       | **Opis** |
@@ -309,7 +309,7 @@ Alternativni proces | A <br> (1-3) Kao i standardni proces. <br> (4) Korisnik po
 
 
 ## 6.6. FZ-06 | Evidencija članarina i plaćanja
-
+[Fran Kundih]
 ### 6.6.1. Detaljna specifikacija dizajna evidencije članarina i plaćanja
 
 | **Naziv**                       | **Opis** |
@@ -362,7 +362,7 @@ Alternativni proces | A <br> (1-3) Kao i standardni proces. <br> (4a) Trener uno
 ![f07](https://github.com/user-attachments/assets/2edd626f-fab3-489e-afa0-a711ec75fd41)
 
 ## 6.9. FZ-09 | Prijava i registracija
-
+[Fran Kundih]
 ### 6.9.1. Detaljna specifikacija dizajna prijave i registracije
 
 Naziv | Opis
