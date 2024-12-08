@@ -1,42 +1,42 @@
-# 1. Specifikacija korisničkih zahtjeva
+# 5. Specifikacija korisničkih zahtjeva
 
-## 1.1. Uvod
+## 5.1. Uvod
 
 [Emanuel Valec]
 
-### 1.1.1. Svrha
+### 5.1.1. Svrha
 
 Svrha ovog dokumenta je pružiti jasno definiranu specifikaciju zahtjeva za softversko rješenje namijenjeno upravljanju sportskim klubom. Dokument je namijenjen svim sudionicima projekta, uključujući tim za razvoj, naručitelja te korisnike sustava (administratore, trenere i članove kluba). Njegov cilj je osigurati razumijevanje svih funkcionalnosti i ograničenja sustava kako bi se olakšala implementacija, testiranje i korištenje rješenja. Dokument služi kao temelj za dizajn, razvoj i testiranje aplikacije.
 
-### 1.1.2. Opseg
+### 5.1.2. Opseg
 
 Ova aplikacija pod nazivom "MyClub" (naziv koji će se koristiti u ostatku dokumenta) pokriva domenu upravljanja sportskim klubovima i omogućuje lakšu organizaciju, komunikaciju i praćenje sportskih aktivnosti unutar kluba. Olakšava rad sportskim trenerima, sportašima, kao i upravi kluba kroz digitalizaciju administrativnih zadataka, poput vođenja termina treninga, statistika momčadi, evidencije dolazaka i praćenja članarina.
 
 Sportski klubovi često imaju problema s učinkovitim upravljanjem rasporedima treninga, komunikacijom između trenera i sportaša, vođenjem evidencije dolazaka, članarina i financijskih izvještaja. Ručno vođenje ovih zadataka može biti dugotrajno i sklono greškama, a često nedostaje i centralizirani sustav koji omogućuje svim korisnicima (sportašima, trenerima, upravi) jednostavan pregled i upravljanje ključnim informacijama u realnom vremenu kao MyClub.
 
-### 1.1.3. Definicije, akronimi, skraćenice
+### 5.1.3. Definicije, akronimi, skraćenice
 
 * MyCLub - naziv softverskog rješenja
 * GDPR - General Data Protection Regulation
 
-### 1.1.4. Reference
+### 5.1.4. Reference
 
 Smjernice za izradu dokumentacije na kolegiju Razvoj programskih proizvoda [Online]. Dostupno:
 https://elf.foi.hr/pluginfile.php/195419/mod_resource/content/2/Smjernice%20za%20izradu%20dokumentacije.pdf
 
-### 1.1.5. Struktura dokumenta
+### 5.1.5. Struktura dokumenta
 
-## 1.2. Općeniti opis
+## 5.2. Općeniti opis
 
 [Emanuel Valec]
 
-### 1.2.1. Perspektiva proizvoda
+### 5.2.1. Perspektiva proizvoda
 
 Softversko rješenje za upravljanje sportskim klubom je u potpunosti neovisno i samostalno. Implementira se kao novi sustav ili sustav koji zamjenjuje stari sustav koji je klub koristio. Glavna svrha je digitalizacija procesa poput upravljanja članovima, treninzima, događajima i financijama, čime zamjenjuje tradicionalne metode vođenja evidencija.
 
 Osnovna tehnologija uključuje relacijsku bazu podataka za pohranu podataka i web servise za slanje obavijesti (npr. SMTP). Softver će se koristiti na Microsoft Windows operacijskom sustavu.
 
-### 1.2.2. Funkcije proizvoda
+### 5.2.2. Funkcije proizvoda
 
 Glavne funkcije softverskog rješenja:
 
@@ -50,7 +50,7 @@ Glavne funkcije softverskog rješenja:
 * Izrada izvještaja za utakmice (evidencija rezultata, performansa igrača, broj kartona)
 * Ocjenjivanje sportaša i praćenje napretka
 
-### 1.2.3. Karakteristike korisnika
+### 5.2.3. Karakteristike korisnika
 
 Softversko rješenje namijenjeno je različitim grupama korisnika s različitim ulogama unutar sportskog kluba:
 
