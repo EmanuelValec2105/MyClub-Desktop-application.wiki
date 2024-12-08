@@ -351,10 +351,24 @@ Kratki opis | Sustav omogućava autoriziranim korisnicima (trenerima) pregled, z
 Sudonici | Treneri, sportaši
 Okidač | Trener želi pregledati zakazane utakmice, zakazati novu, odgoditi postojeću utakmicu ili dodati podatke o događajima na utakmici.
 Preduvjet | Korisnik je prijavljen u sustav.
-Iznimke | (1) Trener unosi termin koji se preklapa s postojećom utakmicom. <br> (2) Trener unosi termin koji se preklapa s postojećim treningom.
+Iznimke | (1) Trener unosi termin koji se preklapa s postojećom utakmicom. <br>
+(2) Trener unosi termin koji se preklapa s postojećim treningom.
 Stanje sustava nakon pojave iznimke | Sustav prikazuje poruku o konfliktu termina i traži unos novog termina.
-Standardni proces | (1) Trener pristupa formi za upravljanje treninzima i utakmicama. <br> (2) Sustav prikazuje popis zakazanih i odgođenih treninga i utakmica. <br> (3) Trener odabire opciju: zakazivanje nove utakmice, odgoda ili unos događaja. <br> (4a) Za zakazivanje: Trener unosi detalje utakmice (datum, vrijeme, protivnik, lokaciju). <br> (4b) Za odgodu: Trener odabire utakmicu i unosi razlog odgode. <br> (4c) Za unos događaja: Trener dodaje podatke o golovima, kartonima i napomene. <br> (5) Sustav spremi promjenu <br> (6) Sustav šalje obavijest sportašima putem e-maila. <br> (7) Sustav ažurira prikaz stanja utakmice za sve korisnike.
-Alternativni proces | A <br> (1-3) Kao i standardni proces. <br> (4a) Trener unosi termin koji se preklapa s postojećim. <br> (5) Sustav prikazuje poruku o konfliktu i traži novi unos. <br> (6) Trener unosi ispravan termin. <br> (7) Sustav spremi promjenu <br> (8) Sustav šalje obavijest sportašima putem e-maila. <br> (9) Sustav ažurira prikaz stanja utakmice za sve korisnike.
+Standardni proces | (1) Trener pristupa formi za upravljanje treninzima i utakmicama. <br> 
+(2) Sustav prikazuje popis zakazanih i odgođenih treninga i utakmica. <br> 
+(3) Trener odabire opciju: zakazivanje nove utakmice, odgoda ili unos događaja. <br> 
+(4a) Za zakazivanje: Trener unosi detalje utakmice (datum, vrijeme, protivnik, lokaciju). <br> 
+(4b) Za odgodu: Trener odabire utakmicu i unosi razlog odgode. <br> 
+(4c) Za unos događaja: Trener dodaje podatke o golovima, kartonima i napomene. <br> 
+(5) Sustav spremi promjenu <br> 
+(6) Sustav šalje obavijest sportašima putem e-maila. <br> 
+(7) Sustav ažurira prikaz stanja utakmice za sve korisnike.
+Alternativni proces | A <br> (1-3) Kao i standardni proces. <br> (4a) Trener unosi termin koji se preklapa s postojećim. <br>
+ (5) Sustav prikazuje poruku o konfliktu i traži novi unos. <br> 
+(6) Trener unosi ispravan termin. <br>
+(7) Sustav spremi promjenu <br> 
+(8) Sustav šalje obavijest sportašima putem e-maila. <br> 
+(9) Sustav ažurira prikaz stanja utakmice za sve korisnike.
 
 
 ### 6.7.2. Dijagram slučaja
@@ -365,21 +379,22 @@ Alternativni proces | A <br> (1-3) Kao i standardni proces. <br> (4a) Trener uno
 
 ![f07](https://github.com/user-attachments/assets/2edd626f-fab3-489e-afa0-a711ec75fd41)
 
-## 6.9. FZ-09 | Prijava i registracija
+## 6.9. FZ-09 | POcjenivanje sportaša
 [Fran Kundih]
-### 6.9.1. Detaljna specifikacija dizajna prijave i registracije
+### 6.9.1. Detaljna specifikacija ocjenivanja sportaša
 
-Naziv | Opis
--|-
-Kratki opis | 
-Sudionici | 
-Okidač | 
-Preduvjet |
-Stanje nakon uspješnog izvršenja | 
-Iznimke | 
-Stanje sustava nakon pojave iznimke | 
-Standardni proces | 
-Alternativni proces | 
+| **Naziv** | **Opis** |
+|----------------------------------|----------|
+| **Kratki opis** | Sustav omogućuje trenerima ocjenjivanje sportaša unošenjem brojčane ocjene (1-10) uz opcionalni opis komentara. Sportaši mogu pregledavati vlastite ocjene i komentare kako bi pratili svoj napredak. |
+| **Sudionici** | 1. Trener - unosi ocjene i komentare<br> 2. Sportaši - pregledavaju svoje ocjene i povratne informacije |
+| **Okidač**| Trener odlučuje ocijeniti sportaša nakon treninga ili natjecanja te pristupa funkcionalnosti ocjenjivanja. |
+| **Preduvjet** | * Trener mora biti prijavljen u sustav s odgovarajućim ovlastima.<br> * Sportaši moraju biti registrirani i dodijeljeni timu koji vodi određeni trener. |
+| **Stanje nakon uspješnog izvršenja** | 1. Ocjena i komentar su uspješno pohranjeni u sustavu.<br> 2. Sportaši mogu pregledati svoje ocjene i komentare.<br> 3. Administrator može generirati izvješća o napretku sportaša. |
+| **Iznimke** | 1. Nevažeći podaci pri unosu ocjene<br> 2. Sportaš nije dodijeljen timu trenera<br> 3. Sustavska pogreška pri spremanju podataka |
+| **Stanje sustava nakon pojave iznimke** | 1. Nevažeći podaci - Sustav ne prihvaća podatke i prikazuje poruku o pogrešci.<br> 2. Sportaš nije dodijeljen timu - Sustav onemogućuje unos i obavještava trenera.<br> 3. Sustavska pogreška - Sustav ne sprema podatke te prikazuje obavijest o tehničkoj pogrešci. |
+| **Standardni proces** | 1. Trener pristupa funkcionalnosti ocjenjivanja sportaša.<br> 2. Trener odabire sportaša iz popisa članova.<br> 3. Trener unosi brojčanu ocjenu i, po želji, komentar.<br> 4. Trener potvrđuje unos ocjene.<br> 5. Sustav pohranjuje podatke i omogućuje pregled ocjena sportašu. |
+| **Alternativni proces** | 5. Ako trener unese nepotpune ili nevažeće podatke, sustav traži ispravke prije spremanja ocjene. |
+
 
 
 ### 6.9.2. Dijagram slučaja
