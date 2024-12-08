@@ -210,6 +210,20 @@ Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
 ## 6.2. FZ-02 | Unos i uređivanje profila sportaša i trenera
 
 ### 6.2.1. Detaljna specifikacija unosa i uređivanja profila sportaša i trenera
+
+Naziv | Opis
+-|-
+Kratki opis | 
+Sudionici | Korisnik
+Okidač | Korisnik traži izmjenu profila
+Preduvjet | Korisnik je prijavljen u aplikaciju
+Stanje nakon uspješnog izvršenja | Profil je uspješno izmijenjen te se vide promjene na zaslonu
+Iznimke | Unesena je nevaljana adresa elektroničke pošte ili lozinke
+Stanje sustava nakon pojave iznimke | Aplikacija javi grešku te zahtjeva ispravak krivo unesene adrese ili lozinke
+Standardni proces | (1) Korisnik pristupa formi za izmjenu profila <br> (2) Aplikacija prikazuje formu s pripadajućim poljima za upis. <br> (3) Korisnik ubacuje sliku u pripadajuće polje (4) Korisnik traži spremanje promjene <br> (5) Sustav pohranjuje promjene <br> (6) Aplikacija potvrđuje uspješno spremanje
+Alternativni proces | A <br> (1-2) Kao i standardni proces <br> (3) Korisnik upisuje novu adresu elektroničke pošte <br> (4) Kao i standardni proces <br> (5) Sustav šalje potvrdni e-mail na novu adresu korisnik <br> (6) Korisnik prihvaća promjenu <br> (7) Sustav pohranjuje promjene <br> (8) Aplikacija potvrđuje uspješno spremanje <br> B <br> (1-2) Kao i standardni proces <br> (3) Korisnik mijenja lozinku <br> (4-6) <br> C <br> (1-2) Kao i standardni proces <br> (3) Korisnik upisuje nevaljanu adresu elektroničke pošte <br> (4) Kao i standardni proces <br> (5) Aplikacija prikazuje poruku greške te zahtjeva ispravak <br> D <br> (1-2) Kao i standardni proces <br> (3) Korisnik upisuje lozinku u nedopuštenom formatu <br> (5) Aplikacija prikazuje poruku greške te zahtjeva ispravak
+
+
 ### 6.2.2. Dijagram slučaja
 ### 6.2.3. Dijagram slijeda
 ### 6.2.4. Dijagram aktivnosti
@@ -219,6 +233,17 @@ Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
 ## 6.4. FZ-04 | Pregled treninga, utakmica i potvrda dolaska
 
 ### 6.4.1. Detaljna specifikacija pregleda treninga, utakmica i potvrda dolazaka
+
+Naziv | Opis
+-|-
+Kratki opis | Sustav omogućuje autoriziranim korisnicima pregled prošlih i nadolazećih treninga i utakmica te potvrdu dolaska ili nedolaska na iste
+Sudionici | Korisnik
+Okidač | Korisnik pristupi formi za pregled treninga i utakmica ili potvrde dolaska
+Iznimke | (1) Nema zakazanih treninga ili utakmica. <br> (2) Korisnik pokuša potvrditi dolazak nakon isteka vremena za prijavu.
+Stanje sustava nakon pojave iznimke | (1) Korisnik vidi poruku da nema dostupnih treninga ili utakmica. <br> (2) Sustav prikazuje poruku da je rok za potvrdu dolaska istekao.
+Standardni proces | (1) Korisnik pristupa formi za treninge i utakmice. <br> (2) Sustav prikazuje popis prošlih i nadolazećih treninga/utakmica. <br> (3) Korisnik odabire nadolazeći trening ili utakmicu. <br> (4) Sustav omogućuje korisniku da potvrdi dolazak ili nedolazak. <br> (5) Korisnik unosi svoju potvrdu i šalje zahtjev. <br> (6) Sustav sprema potvrdu i prikazuje uspješnu poruku. <br>
+Alternativni proces | A <br> (1-3) Kao i standardni proces. <br> (4) Korisnik pokušava potvrditi dolazak nakon isteka vremena za prijavu. <br> (5) Sustav prikazuje poruku o isteku roka za prijavu. <br> B <br> (1-3) Kao i standardni proces. <br> (4) Sustav ne uspijeva pohraniti potvrdu dolaska zbog tehničke greške. <br> (5) Sustav prikazuje poruku greške i omogućava ponovno pokušavanje. <br>
+
 ### 6.4.2. Dijagram slučaja
 ### 6.4.3. Dijagram slijeda
 ### 6.4.4. Dijagram aktivnosti
@@ -229,6 +254,19 @@ Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
 
 
 ### 6.7.1. Detaljna specifikacija upravljanjem utakmica
+
+Naziv | Opis
+-|-
+Kratki opis | Sustav omogućava autoriziranim korisnicima (trenerima) pregled, zakazivanje, odgodu utakmica i dodavanje događaja vezanih uz utakmice.
+Sudonici | Treneri, sportaši
+Okidač | Trener želi pregledati zakazane utakmice, zakazati novu, odgoditi postojeću utakmicu ili dodati podatke o događajima na utakmici.
+Preduvjet | Korisnik je prijavljen u sustav.
+Iznimke | (1) Trener unosi termin koji se preklapa s postojećom utakmicom. <br> (2) Trener unosi termin koji se preklapa s postojećim treningom.
+Stanje sustava nakon pojave iznimke | Sustav prikazuje poruku o konfliktu termina i traži unos novog termina.
+Standardni proces | (1) Trener pristupa formi za upravljanje treninzima i utakmicama. <br> (2) Sustav prikazuje popis zakazanih i odgođenih treninga i utakmica. <br> (3) Trener odabire opciju: zakazivanje nove utakmice, odgoda ili unos događaja. <br> (4a) Za zakazivanje: Trener unosi detalje utakmice (datum, vrijeme, protivnik, lokaciju). <br> (4b) Za odgodu: Trener odabire utakmicu i unosi razlog odgode. <br> (4c) Za unos događaja: Trener dodaje podatke o golovima, kartonima i napomene. <br> (5) Sustav spremi promjenu <br> (6) Sustav šalje obavijest sportašima putem e-maila. <br> (7) Sustav ažurira prikaz stanja utakmice za sve korisnike.
+Alternativni proces | A <br> (1-3) Kao i standardni proces. <br> (4a) Trener unosi termin koji se preklapa s postojećim. <br> (5) Sustav prikazuje poruku o konfliktu i traži novi unos. <br> (6) Trener unosi ispravan termin. <br> (7) Sustav spremi promjenu <br> (8) Sustav šalje obavijest sportašima putem e-maila. <br> (9) Sustav ažurira prikaz stanja utakmice za sve korisnike.
+
+
 ### 6.7.2. Dijagram slučaja
 ### 6.7.3. Dijagram slijeda
 ### 6.7.4. Dijagram aktivnosti
