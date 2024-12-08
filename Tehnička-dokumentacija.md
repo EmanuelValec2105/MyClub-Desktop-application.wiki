@@ -279,7 +279,11 @@ Alternativni proces | **Dodavanje:** <br> (1-2) Kao i standardni proces <br> (3)
 
 ### 6.3.2. Dijagram podataka
 
+![FZ-3-dijagram_podataka](https://github.com/user-attachments/assets/83048ccf-512f-4b5c-ac02-65bc318e1e70)
+
 ### 6.3.3. Dijagram klasa
+
+![FZ3-klasa](https://github.com/user-attachments/assets/efbb976b-28c1-4b29-8231-df30f9dcca97)
 
 ### 6.3.4. Dijagram slijeda
 
