@@ -207,6 +207,35 @@ Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
 
 # 6. Dizajn softverskog sustava
 
+## 6.1. FZ-01 | Prijava i registracija
+
+### 6.1.1. Detaljna specifikacija dizajna prijave i registracije
+
+Naziv | Opis
+-|-
+Kratki opis | 
+Sudionici | 
+Okidač | 
+Preduvjet |
+Stanje nakon uspješnog izvršenja | 
+Iznimke | 
+Stanje sustava nakon pojave iznimke | 
+Standardni proces | 
+Alternativni proces | 
+
+
+### 6.1.2. Dijagram slučaja
+### 6.1.3. Dijagram slijeda
+### 6.1.4. Dijagram aktivnosti
+### 6.1.5. Dijagram klasa
+![Klasa_F01](https://github.com/user-attachments/assets/554243c3-8559-498c-b340-8a6b95e53a64)
+
+### 6.1.6. Dijagram podataka
+![Podataka_F01](https://github.com/user-attachments/assets/05003dce-6307-4c00-bc1b-11103def91bd)
+
+
+
+
 ## 6.2. FZ-02 | Unos i uređivanje profila sportaša i trenera
 
 ### 6.2.1. Detaljna specifikacija unosa i uređivanja profila sportaša i trenera
@@ -279,6 +308,33 @@ Alternativni proces | A <br> (1-3) Kao i standardni proces. <br> (4) Korisnik po
 ![f04](https://github.com/user-attachments/assets/e9e57463-0426-4117-bd23-42eca868039e)
 
 
+## 6.6. FZ-06 | Prijava i registracija
+
+### 6.6.1. Detaljna specifikacija dizajna prijave i registracije
+
+Naziv | Opis
+-|-
+Kratki opis | 
+Sudionici | 
+Okidač | 
+Preduvjet |
+Stanje nakon uspješnog izvršenja | 
+Iznimke | 
+Stanje sustava nakon pojave iznimke | 
+Standardni proces | 
+Alternativni proces | 
+
+
+### 6.6.2. Dijagram slučaja
+### 6.6.3. Dijagram slijeda
+### 6.6.4. Dijagram aktivnosti
+### 6.6.5. Dijagram klasa
+![Klasa_F06](https://github.com/user-attachments/assets/78860262-d03f-480b-8dd1-65da71901a6a)
+
+
+### 6.6.6. Dijagram podataka
+![Podatala_F06](https://github.com/user-attachments/assets/1797cac1-dcb9-4295-9f4f-832b116f4423)
+
 
 
 ## 6.7. FZ-07 | Upravljanje utakmicama
@@ -304,6 +360,33 @@ Alternativni proces | A <br> (1-3) Kao i standardni proces. <br> (4a) Trener uno
 ### 6.7.6. Dijagram podataka
 
 ![f07](https://github.com/user-attachments/assets/2edd626f-fab3-489e-afa0-a711ec75fd41)
+
+## 6.9. FZ-09 | Prijava i registracija
+
+### 6.9.1. Detaljna specifikacija dizajna prijave i registracije
+
+Naziv | Opis
+-|-
+Kratki opis | 
+Sudionici | 
+Okidač | 
+Preduvjet |
+Stanje nakon uspješnog izvršenja | 
+Iznimke | 
+Stanje sustava nakon pojave iznimke | 
+Standardni proces | 
+Alternativni proces | 
+
+
+### 6.9.2. Dijagram slučaja
+### 6.9.3. Dijagram slijeda
+### 6.9.4. Dijagram aktivnosti
+### 6.9.5. Dijagram klasa
+![Klasa_F09](https://github.com/user-attachments/assets/3e841225-8552-432f-b529-3d9b67b798c0)
+
+### 6.9.6. Dijagram podataka
+![Podataka_F09](https://github.com/user-attachments/assets/63160d93-9e26-49d1-ade6-09e0f6f27625)
+
 
 
 
