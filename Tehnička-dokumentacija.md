@@ -110,9 +110,9 @@ Izvor / Porijeklo| Specifikacija projekta, Dominik Černjević
 
 F03| Upravljanje terminima treninga
 -|-
-Zahtjev | Sustav će omogućiti autoriziranim korisnicima (trenerima) pregled, dodavanje, brisanje i odgodu postojećih treninga i utakmica.
+Zahtjev | Sustav će omogućiti autoriziranim korisnicima (trenerima) pregled, dodavanje, brisanje i odgodu postojećih treninga.
 Obrazloženje| Treneri moraju imati navedene mogućnosti kako bi korisnici imali ažuran raspored u svakom trenutku. 
-Način provjere| Nakon uspješno unesese aktivnosti u sustav, nova aktivnost se pojavljuje u rasporedu. Svim korisnicima se šalje obavijest o novo dodanoj aktivnosti na mail. Isti vrijedi i za brisanje, nakon uspješnog brisanja aktivnosti, ista se briše iz rasporeda i svim korisnicima se šalje mail o obrisanoj aktivnosti.
+Način provjere| Nakon uspješno unesenog treninga u sustav, novi trening se pojavljuje u rasporedu. Svim korisnicima se šalje obavijest o novom treningu na mail. Isti vrijedi i za brisanje, nakon uspješnog brisanja treninga, isti se briše iz rasporeda i svim korisnicima se šalje mail o obrisanom treningu.
 Prioritet [1-5] | 2
 Izvor / Porijeklo| Specifikacija projekta, Emanuel Valec
 
