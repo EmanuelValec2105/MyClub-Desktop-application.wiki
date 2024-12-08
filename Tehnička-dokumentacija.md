@@ -211,17 +211,17 @@ Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
 
 ### 6.1.1. Detaljna specifikacija dizajna prijave i registracije
 
-Naziv | Opis
--|-
-Kratki opis | 
-Sudionici | 
-Okidač | 
-Preduvjet |
-Stanje nakon uspješnog izvršenja | 
-Iznimke | 
-Stanje sustava nakon pojave iznimke | 
-Standardni proces | 
-Alternativni proces | 
+| **Naziv**                       | **Opis** |
+|----------------------------------|----------|
+| **Kratki opis**                 | Korisnici aplikacije moraju se prvo registrirati kako bi stekli pristup aplikaciji. Registracija zahtijeva unos osobnih podataka (ime, prezime, e-mail adresa, lozinka). Klub tada odlučuje hoće li prihvatiti korisnički zahtjev ili ga odbiti. Nakon prihvaćanja, korisnici mogu pristupiti sustavu prijavom putem svojih podataka. |
+| **Sudionici**                   | 1. Korisnik - osoba koja se registrira ili koristi registraciju<br>2. Admin - odobrava ili odbija zahtjev za registraciju |
+| **Okidač**                      | Okidač za ovaj proces je kada korisnik unese svoje podatke u sustav i pritisne dugme za prijavu ili registraciju, gdje sustav zatim šalje zahtjev za odobrenje klubu. |
+| **Preduvjet**                   | * Korisnik mora imati pristup aplikaciji<br>* Korisnik mora unijeti valjane podatke |
+| **Stanje nakon uspješnog izvršenja** | 1. Ako je korisnik uspješno registriran i admin odobri njegov zahtjev, korisnik se pohranjuje u bazu podataka.<br>2. Status korisnika postaje "Prihvaćen".<br>3. Korisnik može koristiti e-mail adresu i lozinku za prijavu u sustav.<br>4. Admin ima pristup listi svih prihvaćenih korisnika. |
+| **Iznimke**                    | 1. Korisnički podaci su već u bazi<br>2. Nevažeći podaci<br>3. Korisnik je odbijen od strane kluba |
+| **Stanje sustava nakon pojave iznimke** | 1. Korisnički podaci su već u bazi - Sustav ne pohranjuje podatke te obavještava korisnika o problemu.<br>2. Nevažeći podaci - Sustav ne pohranjuje podatke te obavještava korisnika o problemu.<br>3. Korisnik je odbijen od strane kluba - Sustav ne pohranjuje podatke te obavještava korisnika kako je njegov zahtjev odbijen. |
+| **Standardni proces**           | 1. Korisnik unosi svoje podatke u obrazac za registraciju (ime, prezime, e-mail, lozinka).<br>2. Korisnik šalje zahtjev za registraciju.<br>3. Sustav šalje zahtjev za odobrenje klubu.<br>4. Klub pregleda zahtjev i odobrava ili odbija korisnika.<br>5. Ako je zahtjev odobren, korisnik je pohranjen u bazu podataka i može se prijaviti. |
+| **Alternativni proces**         | 5. Ako je zahtjev odbijen, korisniku je poslana obavijest o odbijenoj registraciji. |
 
 
 ### 6.1.2. Dijagram slučaja
@@ -308,21 +308,21 @@ Alternativni proces | A <br> (1-3) Kao i standardni proces. <br> (4) Korisnik po
 ![f04](https://github.com/user-attachments/assets/e9e57463-0426-4117-bd23-42eca868039e)
 
 
-## 6.6. FZ-06 | Prijava i registracija
+## 6.6. FZ-06 | Evidencija članarina i plaćanja
 
-### 6.6.1. Detaljna specifikacija dizajna prijave i registracije
+### 6.6.1. Detaljna specifikacija dizajna evidencije članarina i plaćanja
 
-Naziv | Opis
--|-
-Kratki opis | 
-Sudionici | 
-Okidač | 
-Preduvjet |
-Stanje nakon uspješnog izvršenja | 
-Iznimke | 
-Stanje sustava nakon pojave iznimke | 
-Standardni proces | 
-Alternativni proces | 
+| **Naziv**                       | **Opis** |
+|----------------------------------|----------|
+| **Kratki opis**                 | Sustav omogućuje klubu vođenje evidencije o plaćenim i neplaćenim članarinama, kao i ostalim financijskim troškovima. Klub može dodavati, ažurirati i pregledavati uplate članarina te pratiti financijsko stanje. |
+| **Sudionici**                   | 1. Administrator kluba - upravlja evidencijom članarina<br>2. Članovi kluba - primaju uplatnice i izvršavaju plaćanja |
+| **Okidač**                      | Administrator kreira ili ažurira uplatnicu za članove kluba ili korisnik izvrši plaćanje članarine. |
+| **Preduvjet**                   | * Administrator mora imati pristup sustavu s odgovarajućim ovlastima.<br>* Članovi kluba moraju biti registrirani u sustavu. |
+| **Stanje nakon uspješnog izvršenja** | 1. Uplata članarine je uspješno evidentirana.<br>2. Ažurirano financijsko stanje kluba.<br>3. Članovi kluba imaju ažuriran status uplate članarine. |
+| **Iznimke**                    | 1. Pogrešan unos iznosa uplate<br>2. Nevažeći član kluba<br>3. Sustavska pogreška tijekom obrade podataka |
+| **Stanje sustava nakon pojave iznimke** | 1. Pogrešan unos iznosa uplate - Sustav odbacuje podatke i obavještava administratora.<br>2. Nevažeći član kluba - Sustav ne prihvaća uplatu i obavještava administratora.<br>3. Sustavska pogreška - Podaci se ne pohranjuju, a administrator prima obavijest o grešci. |
+| **Standardni proces**           | 1. Administrator kreira uplatnicu za članove kluba.<br>2. Sustav automatski šalje uplatnicu članovima kluba.<br>3. Članovi kluba izvršavaju uplatu prema specifikacijama.<br>4. Sustav evidentira uplatu i ažurira status korisnika kao "Plaćeno".<br>5. Administrator može pregledati i upravljati evidencijom uplata. |
+| **Alternativni proces**         | 5. Ako član ne plati članarinu unutar zadanog roka, sustav automatski šalje obavijest o neplaćenoj članarini. |
 
 
 ### 6.6.2. Dijagram slučaja
