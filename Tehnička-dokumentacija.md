@@ -90,14 +90,24 @@ Ne očekujemo značajne zakonske promjene koje bi zahtijevale drukčije vođenje
 Nema potrebe
 
 ## 1.3. Funkcionalni zahtjevi
-
-F01| Registracija / Prijava
+### FZ01 Prijava i registracija
+FZ01| Registracija / Prijava
 -|-
 Zahtjev | Sustav će omogućiti registraciju i prijavu korisnika uz unos e-mail adrese, lozinke i kratkog opisa korisnika. Klub će odlučiti o primitku ili odbijanju upisa, a primljeni korisnici će se prijavljivati pomoću e-mail adrese i lozinke.
 Obrazloženje| Registracija je potrebna kako bi samo ovlašteni korisnici mogli pristupiti sustavu te podacima, a klub može kontrolirati tko je primljen u aplikaciju.
 Način provjere| Kod registracije korisnik ispunjava podatke te šalje zahtjev za registraciju. Nakon što je zahtjev odobren, korisnik se prijavljuje pomoću odabrane e-mail adrese i lozinke.
 Prioritet [1-5] | 1
 Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
+
+
+#### Dijagram Podataka
+![DijagramPodatakaF01](https://github.com/user-attachments/assets/ea4115d1-8693-4c24-8f3a-1d2050a4f0a3)
+
+
+#### Dijagram Klasa
+![DijagramKlasaF01](https://github.com/user-attachments/assets/92291e1f-fb5c-4c30-99be-80e2ecbca455)
+
+
 
 F02| Unos i uređivanje profila sportaša i trenera
 -|-
