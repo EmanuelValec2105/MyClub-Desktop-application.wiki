@@ -142,6 +142,8 @@ Način provjere| Nakon uspješne evidencije dolaska, na korisnikovom profilu se 
 Prioritet [1-5] | 3
 Izvor / Porijeklo| Specifikacija projekta, Emanuel Valec
 
+
+### FZ06 Evidencija članarina i plačanja
 F06| Evidencija članarina i plaćanja
 -|-
 Zahtjev | Sustav će omogućiti klubu vođenje evidencije o plaćenim i neplaćenim članarinama te ostalim troškovima.
@@ -149,6 +151,12 @@ Obrazloženje| Klub će imati pristup evidenciji članarina koja je potrebna za 
 Način provjere| Klub šalje uplatnicu svojim sportašima, te nakon što korisnici naprave uplatu, klub ima evidenciju tko je napravio uplatu za članarinu a tko nije
 Prioritet [1-5] | 3
 Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
+#### Dijagram Klasa
+![Class Diagram1](https://github.com/user-attachments/assets/1e7de06b-8342-43b3-bfc6-903b25b1e61d)
+
+#### Dijagram Podataka
+![image](https://github.com/user-attachments/assets/95de1890-e3f4-491c-9f24-18245ae57b42) 
+
 
 F07| Upravljanje utakmicama
 -|-
