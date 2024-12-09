@@ -279,14 +279,14 @@ Alternativni proces | A <br> (1-2) Kao i standardni proces <br> (3) Korisnik upi
 
 Naziv | Opis
 -|-
-Kratki opis | Treneri mogu pregledati sve aktivne termine treninga i utakmica, dodavati, brisati i mijenjati iste.
+Kratki opis | Treneri mogu pregledati sve aktivne termine treninga, dodavati, brisati i mijenjati iste.
 Sudionici | Autorizirani korisnik (trener)
-Okidač | Trener otvara formu rasporeda treninga i utakmica.
+Okidač | Trener otvara formu rasporeda treninga.
 Preduvjet | Trener je prijavljen u aplikaciju.
 Stanje nakon uspješnog izvršenja | Otvorena forma s prikazom rasporeda, ukoliko je nakon toga mijenjao raspored, prikazuje mu se ažuriran raspored.
-Iznimke | Kod dodavanja ili promjene treninga ili utakmice nisu uneseni svi podaci ili je unesen datum iz prošlosti.
+Iznimke | Kod dodavanja ili promjene treninga nisu uneseni svi podaci ili je unesen datum iz prošlosti.
 Stanje sustava nakon pojave iznimke | Aplikacija javlja grešku i zahtijeva ispravan unos podataka.
-Standardni proces | **Dodavanje:** <br> (1) Trener otvara formu rasporeda treninga i utakmica. <br> (2) Trener pritišće na gumb "Dodaj". <br> (3) Trener popunjava formu s potrebnim podacima. (4) Trener pritišće gumb za spremanje. <br> (5) Sustav pohranjuje promjene <br> (6) U rasporedu je vidljiv dodani termin. <br> **Mijenjanje:** <br> (1) Trener otvara formu rasporeda treninga i utakmica. <br> (2) Trener odabire željeni termin u rasporedu. <br> (3) Trener pritišće na gumb "Izmjeni". <br> (4) Trener mijenja željene podatke u formi. <br> (5) Trener pritišće gumb za spremanje. <br> (6) Sustav pohranjuje promjene <br> (7) U rasporedu su vidljive promjene termina. <br> **Brisanje:** <br> (1) Trener otvara formu rasporeda treninga i utakmica. <br> (3) Trener odabire željeni termin u rasporedu. <br> (3) Trener pritišće na gumb "Dodaj". <br> (4) Otvara se dijaloški okvir: "Jeste li sigurni da želite obrisati?". <br> (5) Trener potvrđuje brisanje. <br> (6) Sustav briše termin iz rasporeda. <br> (7) U rasporedu više nije vidljiv obrisani termin.
+Standardni proces | **Dodavanje:** <br> (1) Trener otvara formu rasporeda treninga. <br> (2) Trener pritišće na gumb "Dodaj". <br> (3) Trener popunjava formu s potrebnim podacima. (4) Trener pritišće gumb za spremanje. <br> (5) Sustav pohranjuje promjene <br> (6) U rasporedu je vidljiv dodani termin treninga. <br> **Mijenjanje:** <br> (1) Trener otvara formu rasporeda treninga. <br> (2) Trener odabire željeni termin u rasporedu. <br> (3) Trener pritišće na gumb "Izmjeni". <br> (4) Trener mijenja željene podatke u formi. <br> (5) Trener pritišće gumb za spremanje. <br> (6) Sustav pohranjuje promjene <br> (7) U rasporedu su vidljive promjene termina. <br> **Brisanje:** <br> (1) Trener otvara formu rasporeda treninga. <br> (3) Trener odabire željeni termin u rasporedu. <br> (3) Trener pritišće na gumb "Dodaj". <br> (4) Otvara se dijaloški okvir: "Jeste li sigurni da želite obrisati?". <br> (5) Trener potvrđuje brisanje. <br> (6) Sustav briše termin iz rasporeda. <br> (7) U rasporedu više nije vidljiv obrisani termin.
 Alternativni proces | **Dodavanje:** <br> (1-2) Kao i standardni proces <br> (3) Korisnik ne unosi sve podatke ili unosi datum iz prošlosti. <br> (4) Kao i standardni proces <br> (5) Sustav javlja poruku o grešci. <br> **Mijenjanje:** <br> (1-2) Kao i standardni proces <br> (3) Korisnik briše i ostavlja prazna polja ili mijenja datum u datum iz prošlosti. <br> (4) Kao i standardni proces <br> (5) Sustav javlja poruku o grešci.
 
 ### 6.3.2. Dijagram podataka
@@ -369,7 +369,19 @@ Alternativni proces | Nije primjenjivo.
 
 ### 6.5.3. Dijagram klasa
 
-![FZ5-klasa drawio](https://github.com/user-attachments/assets/c3c7a9ba-4cc4-488f-bceb-d742864acfc6)
+![FZ5-klasa drawio](https://github.com/user-attachments/assets/fffb9464-d287-49eb-91f0-5ecede71b5ce)
+
+### 6.5.4. Dijagram aktivnosti za bilježenje prisutnosti
+
+![FZ5-dodavanje-dij-akt drawio (2)](https://github.com/user-attachments/assets/77c0e443-cdcb-4c42-a857-481bdf2863fa)
+
+### 6.5.4. Dijagram aktivnosti za pregled prisutnosti
+
+![FZ5-prikaz_prisutnosti drawio](https://github.com/user-attachments/assets/dfa34988-0f9a-4362-9155-28d7e88dfd11)
+
+### 6.5.4. Dijagram aktivnosti za generiranje izvještaja
+
+![FZ5-izvještaj-dij-akt drawio](https://github.com/user-attachments/assets/3983bc76-92e3-4bb6-b314-60a4b52c0ef0)
 
 ### 6.5.7. Slika zaslona "Bilježenje prisutnosti"
 
