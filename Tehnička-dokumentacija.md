@@ -304,7 +304,7 @@ Alternativni proces | **Dodavanje:** <br> (1-2) Kao i standardni proces <br> (3)
 
 ### 6.3.7. Slika zaslona "Dodavanje treninga"
 
-
+![image](https://github.com/user-attachments/assets/0b7c2e2d-ede5-46d1-9282-01bfad4b7353)
 
 ## 6.4. FZ-04 | Pregled treninga, utakmica i potvrda dolaska
 
@@ -332,6 +332,22 @@ Alternativni proces | A <br> (1-3) Kao i standardni proces. <br> (4) Korisnik po
 ### 6.4.5. Dijagram podataka
 
 ![f04](https://github.com/user-attachments/assets/e9e57463-0426-4117-bd23-42eca868039e)
+
+
+## 6.5. FZ-05 | Evidencija dolazaka
+### 6.5.1. Detaljna specifikacija evidencije dolazaka
+
+Naziv | Opis
+-|-
+Kratki opis | Treneri će moći voditi evidenciju dolaska te će korisnici moći pregledati svoje dolaske. Osim toga, treneri će moći izraditi izvještaje o redovitosti članova.
+Sudionici | Trener, sportaš
+Okidač | Otvorena lista evidencije za sportaše
+Preduvjet | Korisnik je prijavljen u aplikaciju.
+Stanje nakon uspješnog izvršenja | Sve evidencije su unesene u sustav.
+Iznimke | Nije primjenjivo.
+Stanje sustava nakon pojave iznimke | Nije primjenjivo.
+Standardni proces | <br> **Trener:** (1) Trener otvara listu evidencije sportaša. <br> (2) Trener ispunjava check box s dvije mogućnosti (prisutan, odsutan) za svakog sportaša. <br> (3) Trener pritišće gumb za spremanje. (4) Sustav pohranjuje promjene. <br> (5) Sustav pohranjuje promjene <br> (6) U popisu evidencije je dodana nova evidencija za svakog sportaša. <br> **Sportaš:** <br> (1) Sportaš pritišće na povijest evidencija (2) Sustav otvara povijest evidencija. <br> **Izrada izvještaja:** <br> (1) Trener otvara listu evidencije sportaša. <br> (2) Trener pritišće gumb za izradu izvještaja <br> (3) Sustav generira izvještaj. <br> 
+Alternativni proces | Nije primjenjivo.
 
 
 ## 6.6. FZ-06 | Evidencija članarina i plaćanja
