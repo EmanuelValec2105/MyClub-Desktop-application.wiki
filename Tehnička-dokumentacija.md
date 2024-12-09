@@ -148,11 +148,11 @@ Način provjere| Ako trener zakaže ili odgodi utakmicu, promjena će biti zabil
 Prioritet [1-5] | 5
 Izvor / Porijeklo| Specifikacija projekta, Dominik Černjević
 
-F08| Izrada izvještaja sa utakmice
+F08| Izrada izvještaja utakmice
 -|-
 Zahtjev | Sustav će omogućiti autoriziranim korisnicima (trenerima) evidenciju svih bitnih informacija sa utakmice koje su potrebne za daljnje odluke i moći će izraditi izvještaj s evidentiranim informacijama. 
-Obrazloženje| Trenerima su potrebne informacije sa utakmice (npr. rezultat, kartoni, performanse igrača. i sl.) za daljnje odluke i analize. Kako bi imali sve na jednom mjestu moći će si po potrebi izraditi izvještaj.  
-Način provjere| Nakon popunjavanja svih polja forme za evidencija informacija sa utakmice, forma se zatvara i prikazuje se nova evidencija. 
+Obrazloženje| Trenerima su potrebne informacije sa utakmice (npr. rezultat, performanse igrača. i sl.) za daljnje odluke i analize. Kako bi imali sve na jednom mjestu moći će si po potrebi izraditi izvještaj.  
+Način provjere| Na izvještaju su prikazane sve željene informacije i statistika. 
 Prioritet [1-5] | 3
 Izvor / Porijeklo| Specifikacija projekta, Emanuel Valec
 
@@ -274,8 +274,8 @@ Alternativni proces | A <br> (1-2) Kao i standardni proces <br> (3) Korisnik upi
 
 
 
-## 6.3. FZ-03 | Upravljanje terminima treninga i utakmica
-### 6.3.1. Detaljna specifikacija upravljanja terminima treninga i utakmica
+## 6.3. FZ-03 | Upravljanje terminima treninga
+### 6.3.1. Detaljna specifikacija upravljanja terminima treninga
 
 Naziv | Opis
 -|-
@@ -360,7 +360,7 @@ Preduvjet | Korisnik je prijavljen u aplikaciju.
 Stanje nakon uspješnog izvršenja | Sve evidencije su unesene u sustav.
 Iznimke | Nije primjenjivo.
 Stanje sustava nakon pojave iznimke | Nije primjenjivo.
-Standardni proces | <br> **Trener:** (1) Trener otvara listu evidencije sportaša. <br> (2) Trener ispunjava check box s dvije mogućnosti (prisutan, odsutan) za svakog sportaša. <br> (3) Trener pritišće gumb za spremanje. (4) Sustav pohranjuje promjene. <br> (5) Sustav pohranjuje promjene <br> (6) U popisu evidencije je dodana nova evidencija za svakog sportaša. <br> **Sportaš:** <br> (1) Sportaš pritišće na povijest evidencija (2) Sustav otvara povijest evidencija. <br> **Izrada izvještaja:** <br> (1) Trener otvara listu evidencije sportaša. <br> (2) Trener pritišće gumb za izradu izvještaja <br> (3) Sustav generira izvještaj. <br> 
+Standardni proces | **Trener:** <br> (1) Trener otvara listu evidencije sportaša. <br> (2) Trener ispunjava check box s dvije mogućnosti (prisutan, odsutan) za svakog sportaša. <br> (3) Trener pritišće gumb za spremanje. (4) Sustav pohranjuje promjene. <br> (5) Sustav pohranjuje promjene <br> (6) U popisu evidencije je dodana nova evidencija za svakog sportaša. <br> **Sportaš:** <br> (1) Sportaš pritišće na povijest evidencija (2) Sustav otvara povijest evidencija. <br> **Izrada izvještaja:** <br> (1) Trener otvara listu evidencije sportaša. <br> (2) Trener pritišće gumb za izradu izvještaja <br> (3) Sustav generira izvještaj. <br> 
 Alternativni proces | Nije primjenjivo.
 
 ### 6.5.2. Dijagram podataka
@@ -375,11 +375,11 @@ Alternativni proces | Nije primjenjivo.
 
 ![FZ5-dodavanje-dij-akt drawio (2)](https://github.com/user-attachments/assets/77c0e443-cdcb-4c42-a857-481bdf2863fa)
 
-### 6.5.4. Dijagram aktivnosti za pregled prisutnosti
+### 6.5.5. Dijagram aktivnosti za pregled prisutnosti
 
 ![FZ5-prikaz_prisutnosti drawio](https://github.com/user-attachments/assets/dfa34988-0f9a-4362-9155-28d7e88dfd11)
 
-### 6.5.4. Dijagram aktivnosti za generiranje izvještaja
+### 6.5.6. Dijagram aktivnosti za generiranje izvještaja
 
 ![FZ5-izvještaj-dij-akt drawio](https://github.com/user-attachments/assets/3983bc76-92e3-4bb6-b314-60a4b52c0ef0)
 
@@ -461,6 +461,41 @@ Alternativni proces | A <br> (1-3) Kao i standardni proces. <br> (4a) Trener uno
 
 
 
+## 6.8. FZ-08 | Izrada izvještaja utakmice
+
+### 6.8.1. Detaljna specifikacija izrade izvještaja utakmice
+
+Naziv | Opis
+-|-
+Kratki opis | Treneri će moći evidentirati sve bitne informacije sa utakmice koje su potrebne za daljnje odluke i moći će izraditi izvještaj utakmice.
+Sudionici | Trener
+Okidač | Otvorena forma za evidenciju informacija.
+Preduvjet | Korisnik je prijavljen u aplikaciju.
+Stanje nakon uspješnog izvršenja | Generiran je novi izvještaj.
+Iznimke | Trener ne unosi sve potrebne podatke.
+Stanje sustava nakon pojave iznimke | Sustav javlja poruku greške.
+Standardni proces |(1) Trener otvara listu utakmica. <br> (2) Trener odabire utakmicu koju želi. <br> (3) Trener klikće na gumb za uređivanje utakmice. (4) Sustav otvara formu za uređivanje utakmice. <br> (5) Trener unosi podatke. <br> (6) Trener klikće na gumb za generiranje izvještaja. <br> (7) Sustav sprema promjene podataka o utakmici. <br> (8) Sustav generira izvještaj. <br> (9) Sustav prikazuje izvještaj. 
+Alternativni proces | (1-6) Kao i standardni proces. (7) Sustav prepoznaje da nisu svi podaci uneseni i javlja poruku greške o unosu potrebnih podataka.
+
+### 6.8.2. Dijagram podataka
+
+![FZ8-dij_pod drawio](https://github.com/user-attachments/assets/006e25e8-c66b-4c98-8e63-51a18a30c517)
+
+### 6.8.3. Dijagram klasa
+
+![FZ8-klase](https://github.com/user-attachments/assets/b5dedc4c-b693-4c44-99c7-9bfb7719e093)
+
+### 6.8.4. Dijagram aktivnosti
+
+![FZ8-izvjestaj drawio](https://github.com/user-attachments/assets/87a78ba6-7cc8-45db-bbe3-361320b968c6)
+
+### 6.8.5. Slika zaslona "Odabir utakmice za izvještaj"
+
+![image](https://github.com/user-attachments/assets/f39ac18c-41f3-4615-80b3-c3b957060888)
+
+### 6.8.5. Slika zaslona "Izrada izvještaja"
+
+![image](https://github.com/user-attachments/assets/492a5109-d56f-4501-86af-fc37b54082e9)
 
 ## 6.9. FZ-09 | POcjenivanje sportaša
 [Fran Kundih]
