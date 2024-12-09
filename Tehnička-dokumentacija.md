@@ -224,13 +224,16 @@ Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
 | **Alternativni proces**         | 5. Ako je zahtjev odbijen, korisniku je poslana obavijest o odbijenoj registraciji. |
 
 
-### 6.1.2. Dijagram slučaja
-### 6.1.3. Dijagram slijeda
-### 6.1.4. Dijagram aktivnosti
-### 6.1.5. Dijagram klasa
+### 6.1.2. Dijagram aktivnosti
+#### Registracija
+![act_registration](https://github.com/user-attachments/assets/7c7ff5db-0812-4587-a645-1d4e76a069b2)
+#### Prijava
+![act_login](https://github.com/user-attachments/assets/227c60df-f39a-4a63-9b69-c7e5a6602ca1)
+
+### 6.1.3. Dijagram klasa
 ![Klasa_F01](https://github.com/user-attachments/assets/554243c3-8559-498c-b340-8a6b95e53a64)
 
-### 6.1.6. Dijagram podataka
+### 6.1.4. Dijagram podataka
 ![Podataka_F01](https://github.com/user-attachments/assets/05003dce-6307-4c00-bc1b-11103def91bd)
 
 
@@ -412,14 +415,13 @@ Alternativni proces | Nije primjenjivo.
 | **Alternativni proces**         | 5. Ako član ne plati članarinu unutar zadanog roka, sustav automatski šalje obavijest o neplaćenoj članarini. |
 
 
-### 6.6.2. Dijagram slučaja
-### 6.6.3. Dijagram slijeda
-### 6.6.4. Dijagram aktivnosti
-### 6.6.5. Dijagram klasa
+
+
+### 6.6.2. Dijagram aktivnosti
+![act_memberships](https://github.com/user-attachments/assets/61d921ce-f234-4ae9-bcac-6af1fbd82f42)
+### 6.6.3. Dijagram klasa
 ![Klasa_F06](https://github.com/user-attachments/assets/78860262-d03f-480b-8dd1-65da71901a6a)
-
-
-### 6.6.6. Dijagram podataka
+### 6.6.4. Dijagram podataka
 ![Podatala_F06](https://github.com/user-attachments/assets/1797cac1-dcb9-4295-9f4f-832b116f4423)
 
 
@@ -515,13 +517,13 @@ Alternativni proces | (1-6) Kao i standardni proces. (7) Sustav prepoznaje da ni
 
 
 
-### 6.9.2. Dijagram slučaja
-### 6.9.3. Dijagram slijeda
-### 6.9.4. Dijagram aktivnosti
-### 6.9.5. Dijagram klasa
+### 6.9.2. Dijagram aktivnosti
+![act_rating](https://github.com/user-attachments/assets/1afb11fb-dbe6-47ba-bbdf-9d6ca1612975)
+
+### 6.9.3. Dijagram klasa
 ![Klasa_F09](https://github.com/user-attachments/assets/3e841225-8552-432f-b529-3d9b67b798c0)
 
-### 6.9.6. Dijagram podataka
+### 6.9.4. Dijagram podataka
 ![Podataka_F09](https://github.com/user-attachments/assets/63160d93-9e26-49d1-ade6-09e0f6f27625)
 
 
