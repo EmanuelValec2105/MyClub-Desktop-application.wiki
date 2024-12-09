@@ -363,6 +363,13 @@ Stanje sustava nakon pojave iznimke | Nije primjenjivo.
 Standardni proces | <br> **Trener:** (1) Trener otvara listu evidencije sportaša. <br> (2) Trener ispunjava check box s dvije mogućnosti (prisutan, odsutan) za svakog sportaša. <br> (3) Trener pritišće gumb za spremanje. (4) Sustav pohranjuje promjene. <br> (5) Sustav pohranjuje promjene <br> (6) U popisu evidencije je dodana nova evidencija za svakog sportaša. <br> **Sportaš:** <br> (1) Sportaš pritišće na povijest evidencija (2) Sustav otvara povijest evidencija. <br> **Izrada izvještaja:** <br> (1) Trener otvara listu evidencije sportaša. <br> (2) Trener pritišće gumb za izradu izvještaja <br> (3) Sustav generira izvještaj. <br> 
 Alternativni proces | Nije primjenjivo.
 
+### 6.5.2. Dijagram podataka
+
+![FZ-5-datamodel](https://github.com/user-attachments/assets/47da2c8f-a349-4d6e-8044-71b18507986a)
+
+### 6.5.3. Dijagram klasa
+
+![FZ5-klasa drawio](https://github.com/user-attachments/assets/c3c7a9ba-4cc4-488f-bceb-d742864acfc6)
 
 ## 6.6. FZ-06 | Evidencija članarina i plaćanja
 [Fran Kundih]
