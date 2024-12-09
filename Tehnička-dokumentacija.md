@@ -290,9 +290,16 @@ Alternativni proces | **Dodavanje:** <br> (1-2) Kao i standardni proces <br> (3)
 
 ![FZ3-klasa](https://github.com/user-attachments/assets/efbb976b-28c1-4b29-8231-df30f9dcca97)
 
-### 6.3.4. Dijagram slijeda
+### 6.3.4. Dijagram aktivnosti za dodavanje treninga
 
-### 6.3.5. Dijagram aktivnosti
+![FZ3-dodavanje-dij-akt](https://github.com/user-attachments/assets/f838c413-7bcf-466e-abfd-def0326ba955)
+
+### 6.3.5. Dijagram aktivnosti za brisanje treninga
+
+![FZ3-brisanje-aktivnost](https://github.com/user-attachments/assets/c99c0aeb-000c-4b12-b36e-01e50a32cceb)
+
+### 6.3.6. Slika zaslona "Raspored treninga"
+
 
 ## 6.4. FZ-04 | Pregled treninga, utakmica i potvrda dolaska
 
