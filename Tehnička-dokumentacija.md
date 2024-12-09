@@ -254,17 +254,18 @@ Alternativni proces | A <br> (1-2) Kao i standardni proces <br> (3) Korisnik upi
 
 
 ### 6.2.2. Dijagram slijeda
-![f02_slijeda](https://github.com/user-attachments/assets/2467de9c-ac54-40b2-b46e-be520801e049)
+![f02_slijeda](https://github.com/user-attachments/assets/2b277c76-9672-4ee6-8419-e703ce410e21)
+
 
 ### 6.2.3. Dijagram aktivnosti
-![f02_aktivnosti](https://github.com/user-attachments/assets/1cca02f1-a880-452d-9103-6e8a6402df8b)
+![f02_aktivnosti](https://github.com/user-attachments/assets/18259a92-9bb8-4fd6-9553-6e1d87d4459b)
 
 ### 6.2.4. Dijagram klasa
-![f02_klasa](https://github.com/user-attachments/assets/e25a60cb-1478-4fcc-835c-3ba8f3e8aa89)
+![f02_klasa](https://github.com/user-attachments/assets/50c2f769-6f8d-4eb1-998a-5d3253a7f7c9)
 
 ### 6.2.5. Dijagram podataka
+![f02_podataka](https://github.com/user-attachments/assets/fbae8677-3e9a-4971-b58e-14568b9b91c0)
 
-![f02](https://github.com/user-attachments/assets/b555b0b6-99e4-4006-a0af-9335a20199c1)
 
 
 ## 6.3. FZ-03 | Upravljanje terminima treninga i utakmica
@@ -321,17 +322,17 @@ Standardni proces | (1) Korisnik pristupa formi za treninge i utakmice. <br> (2)
 Alternativni proces | A <br> (1-3) Kao i standardni proces. <br> (4) Korisnik pokušava potvrditi dolazak nakon isteka vremena za prijavu. <br> (5) Sustav prikazuje poruku o isteku roka za prijavu. <br> B <br> (1-3) Kao i standardni proces. <br> (4) Sustav ne uspijeva pohraniti potvrdu dolaska zbog tehničke greške. <br> (5) Sustav prikazuje poruku greške i omogućava ponovno pokušavanje. <br>
 
 ### 6.4.2. Dijagram slijeda
-![f04_slijeda](https://github.com/user-attachments/assets/cb9523b8-d05d-4984-ba4b-31dade5327b7)
+![f04_slijeda](https://github.com/user-attachments/assets/6cf07031-30f6-4e62-b5ef-32f5abdb98b1)
 
 ### 6.4.3. Dijagram aktivnosti
-![f04_aktivnosti](https://github.com/user-attachments/assets/a49d7e15-0e00-4ba2-b6af-00425166d8bd)
+![f04_aktivnosti](https://github.com/user-attachments/assets/f950bbee-1748-48b4-b829-7066b92363fb)
 
 ### 6.4.4. Dijagram klasa
-![f04_klasa](https://github.com/user-attachments/assets/b1600666-95ee-4073-99ce-7bdc1d6e2530)
+![f04_klasa](https://github.com/user-attachments/assets/1c0e0a5a-0c09-40bf-8f79-2028914d9dde)
+
 
 ### 6.4.5. Dijagram podataka
-
-![f04](https://github.com/user-attachments/assets/e9e57463-0426-4117-bd23-42eca868039e)
+![f04_podataka](https://github.com/user-attachments/assets/b9457dbf-3e1b-4d35-9236-8ef36809bbdc)
 
 
 ## 6.5. FZ-05 | Evidencija dolazaka
@@ -389,33 +390,23 @@ Kratki opis | Sustav omogućava autoriziranim korisnicima (trenerima) pregled, z
 Sudonici | Treneri, sportaši
 Okidač | Trener želi pregledati zakazane utakmice, zakazati novu, odgoditi postojeću utakmicu ili dodati podatke o događajima na utakmici.
 Preduvjet | Korisnik je prijavljen u sustav.
-Iznimke | (1) Trener unosi termin koji se preklapa s postojećom utakmicom. <br>
-(2) Trener unosi termin koji se preklapa s postojećim treningom.
-Stanje sustava nakon pojave iznimke | Sustav prikazuje poruku o konfliktu termina i traži unos novog termina.
-Standardni proces | (1) Trener pristupa formi za upravljanje treninzima i utakmicama. <br> 
-(2) Sustav prikazuje popis zakazanih i odgođenih treninga i utakmica. <br> 
-(3) Trener odabire opciju: zakazivanje nove utakmice, odgoda ili unos događaja. <br> 
-(4a) Za zakazivanje: Trener unosi detalje utakmice (datum, vrijeme, protivnik, lokaciju). <br> 
-(4b) Za odgodu: Trener odabire utakmicu i unosi razlog odgode. <br> 
-(4c) Za unos događaja: Trener dodaje podatke o golovima, kartonima i napomene. <br> 
-(5) Sustav spremi promjenu <br> 
-(6) Sustav šalje obavijest sportašima putem e-maila. <br> 
-(7) Sustav ažurira prikaz stanja utakmice za sve korisnike.
-Alternativni proces | A <br> (1-3) Kao i standardni proces. <br> (4a) Trener unosi termin koji se preklapa s postojećim. <br>
- (5) Sustav prikazuje poruku o konfliktu i traži novi unos. <br> 
-(6) Trener unosi ispravan termin. <br>
-(7) Sustav spremi promjenu <br> 
-(8) Sustav šalje obavijest sportašima putem e-maila. <br> 
-(9) Sustav ažurira prikaz stanja utakmice za sve korisnike.
+Iznimke | (1) Trener unosi termin koji se preklapa s postojećom utakmicom. <br> (2) Trener unosi termin koji se preklapa s postojećim treningom. <br> Stanje sustava nakon pojave iznimke | Sustav prikazuje poruku o konfliktu termina i traži unos novog termina.
+Standardni proces | (1) Trener pristupa formi za upravljanje treninzima i utakmicama. <br> (2) Sustav prikazuje popis zakazanih i odgođenih treninga i utakmica. <br> (3) Trener odabire opciju: zakazivanje nove utakmice, odgoda ili unos događaja. <br> (4a) Za zakazivanje: Trener unosi detalje utakmice (datum, vrijeme, protivnik, lokaciju). <br> (4b) Za odgodu: Trener odabire utakmicu i unosi razlog odgode. <br> (4c) Za unos događaja: Trener dodaje podatke o golovima, kartonima i napomene. <br> (5) Sustav spremi promjenu <br> (6) Sustav šalje obavijest sportašima putem e-maila. <br> (7) Sustav ažurira prikaz stanja utakmice za sve korisnike.
+Alternativni proces | A <br> (1-3) Kao i standardni proces. <br> (4a) Trener unosi termin koji se preklapa s postojećim. <br> (5) Sustav prikazuje poruku o konfliktu i traži novi unos. <br> (6) Trener unosi ispravan termin. <br> (7) Sustav spremi promjenu <br> (8) Sustav šalje obavijest sportašima putem e-maila. <br> (9) Sustav ažurira prikaz stanja utakmice za sve korisnike.
+
+### 6.7.2. Dijagram slijeda
+![f07_slijeda](https://github.com/user-attachments/assets/dce147b8-35cb-4c63-9f1d-7fe067f1ff34)
+
+### 6.7.3. Dijagram aktivnosti
+![f07_aktivnosti](https://github.com/user-attachments/assets/ad799588-b5d1-4204-8a84-e80243bd0df1)
+
+### 6.7.4. Dijagram klasa
+![f07_klasa](https://github.com/user-attachments/assets/fe2ea817-48f9-4b17-9a34-e695dd84f170)
+
+### 6.7.5. Dijagram podataka
+![f07_podataka](https://github.com/user-attachments/assets/ebbebbee-1e20-468d-988d-0d4a373b3831)
 
 
-### 6.7.2. Dijagram slučaja
-### 6.7.3. Dijagram slijeda
-### 6.7.4. Dijagram aktivnosti
-### 6.7.5. Dijagram klasa
-### 6.7.6. Dijagram podataka
-
-![f07](https://github.com/user-attachments/assets/2edd626f-fab3-489e-afa0-a711ec75fd41)
 
 ## 6.9. FZ-09 | POcjenivanje sportaša
 [Fran Kundih]
@@ -457,7 +448,9 @@ Alternativni proces | A <br> (1-3) Kao i standardni proces. <br> (4a) Trener uno
 
 [svi članovi]
 
-![era](https://github.com/user-attachments/assets/6d1b0500-3180-4020-b281-e4b61ce950a8)
+![kompletni_era](https://github.com/user-attachments/assets/d2b32866-2e94-47b6-8f24-f11ad6f46641)
+
+
 
 
 
