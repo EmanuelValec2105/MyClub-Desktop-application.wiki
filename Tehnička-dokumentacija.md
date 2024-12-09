@@ -371,6 +371,18 @@ Alternativni proces | Nije primjenjivo.
 
 ![FZ5-klasa drawio](https://github.com/user-attachments/assets/c3c7a9ba-4cc4-488f-bceb-d742864acfc6)
 
+### 6.5.7. Slika zaslona "Bilježenje prisutnosti"
+
+![image](https://github.com/user-attachments/assets/ea575143-c02a-410b-af2a-732387d43f1f)
+
+### 6.5.8. Slika zaslona "Pregled prisutnosti"
+
+![image](https://github.com/user-attachments/assets/04cb798b-9e55-4eb2-8006-5502465c7352)
+
+### 6.5.9. Slika zaslona "Izrada izvještaja"
+
+![image](https://github.com/user-attachments/assets/5bfaf26e-dad5-4cf7-8536-ed900e997c76)
+
 ## 6.6. FZ-06 | Evidencija članarina i plaćanja
 [Fran Kundih]
 ### 6.6.1. Detaljna specifikacija dizajna evidencije članarina i plaćanja
