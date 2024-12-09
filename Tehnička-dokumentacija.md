@@ -253,11 +253,16 @@ Standardni proces | (1) Korisnik pristupa formi za izmjenu profila <br> (2) Apli
 Alternativni proces | A <br> (1-2) Kao i standardni proces <br> (3) Korisnik upisuje novu adresu elektroničke pošte <br> (4) Kao i standardni proces <br> (5) Sustav šalje potvrdni e-mail na novu adresu korisnik <br> (6) Korisnik prihvaća promjenu <br> (7) Sustav pohranjuje promjene <br> (8) Aplikacija potvrđuje uspješno spremanje <br> B <br> (1-2) Kao i standardni proces <br> (3) Korisnik mijenja lozinku <br> (4-6) <br> C <br> (1-2) Kao i standardni proces <br> (3) Korisnik upisuje nevaljanu adresu elektroničke pošte <br> (4) Kao i standardni proces <br> (5) Aplikacija prikazuje poruku greške te zahtjeva ispravak <br> D <br> (1-2) Kao i standardni proces <br> (3) Korisnik upisuje lozinku u nedopuštenom formatu <br> (5) Aplikacija prikazuje poruku greške te zahtjeva ispravak
 
 
-### 6.2.2. Dijagram slučaja
-### 6.2.3. Dijagram slijeda
-### 6.2.4. Dijagram aktivnosti
-### 6.2.5. Dijagram klasa
-### 6.2.6. Dijagram podataka
+### 6.2.2. Dijagram slijeda
+![f02_slijeda](https://github.com/user-attachments/assets/2467de9c-ac54-40b2-b46e-be520801e049)
+
+### 6.2.3. Dijagram aktivnosti
+![f02_aktivnosti](https://github.com/user-attachments/assets/1cca02f1-a880-452d-9103-6e8a6402df8b)
+
+### 6.2.4. Dijagram klasa
+![f02_klasa](https://github.com/user-attachments/assets/e25a60cb-1478-4fcc-835c-3ba8f3e8aa89)
+
+### 6.2.5. Dijagram podataka
 
 ![f02](https://github.com/user-attachments/assets/b555b0b6-99e4-4006-a0af-9335a20199c1)
 
@@ -303,11 +308,16 @@ Stanje sustava nakon pojave iznimke | (1) Korisnik vidi poruku da nema dostupnih
 Standardni proces | (1) Korisnik pristupa formi za treninge i utakmice. <br> (2) Sustav prikazuje popis prošlih i nadolazećih treninga/utakmica. <br> (3) Korisnik odabire nadolazeći trening ili utakmicu. <br> (4) Sustav omogućuje korisniku da potvrdi dolazak ili nedolazak. <br> (5) Korisnik unosi svoju potvrdu i šalje zahtjev. <br> (6) Sustav sprema potvrdu i prikazuje uspješnu poruku. <br>
 Alternativni proces | A <br> (1-3) Kao i standardni proces. <br> (4) Korisnik pokušava potvrditi dolazak nakon isteka vremena za prijavu. <br> (5) Sustav prikazuje poruku o isteku roka za prijavu. <br> B <br> (1-3) Kao i standardni proces. <br> (4) Sustav ne uspijeva pohraniti potvrdu dolaska zbog tehničke greške. <br> (5) Sustav prikazuje poruku greške i omogućava ponovno pokušavanje. <br>
 
-### 6.4.2. Dijagram slučaja
-### 6.4.3. Dijagram slijeda
-### 6.4.4. Dijagram aktivnosti
-### 6.4.5. Dijagram klasa
-### 6.4.6. Dijagram podataka
+### 6.4.2. Dijagram slijeda
+![f04_slijeda](https://github.com/user-attachments/assets/cb9523b8-d05d-4984-ba4b-31dade5327b7)
+
+### 6.4.3. Dijagram aktivnosti
+![f04_aktivnosti](https://github.com/user-attachments/assets/a49d7e15-0e00-4ba2-b6af-00425166d8bd)
+
+### 6.4.4. Dijagram klasa
+![f04_klasa](https://github.com/user-attachments/assets/b1600666-95ee-4073-99ce-7bdc1d6e2530)
+
+### 6.4.5. Dijagram podataka
 
 ![f04](https://github.com/user-attachments/assets/e9e57463-0426-4117-bd23-42eca868039e)
 
