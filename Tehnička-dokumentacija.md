@@ -460,7 +460,6 @@ Alternativni proces | A <br> (1-3) Kao i standardni proces. <br> (4a) Trener uno
 
 
 
-
 ## Arhitektura sustava
 
 [Dominik Černjević]
@@ -473,13 +472,9 @@ Alternativni proces | A <br> (1-3) Kao i standardni proces. <br> (4a) Trener uno
 
 ![kompletni_era](https://github.com/user-attachments/assets/d2b32866-2e94-47b6-8f24-f11ad6f46641)
 
+## Kompletan dijagram slučaja
+![kompletan_use_case](https://github.com/user-attachments/assets/be6ae1a1-9717-4fd1-a419-99eafb5369e0)
 
-
-
-
-## Detaljna specifikacija slučajeva korištenja
-
-## Detaljna specifikacija vizualizacije podataka
 
 
 # 7. Podaci o testiranju
