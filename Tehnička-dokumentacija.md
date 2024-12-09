@@ -267,6 +267,12 @@ Alternativni proces | A <br> (1-2) Kao i standardni proces <br> (3) Korisnik upi
 ![f02_podataka](https://github.com/user-attachments/assets/fbae8677-3e9a-4971-b58e-14568b9b91c0)
 
 
+### 6.2.6 Skice zaslona
+![f02_profil](https://github.com/user-attachments/assets/87d34d9e-6e3c-4b50-83bf-3f865c50f77e)
+
+![f02_izmjena_profila](https://github.com/user-attachments/assets/7bf356ec-50c7-4ea7-a31d-4ac7ed8a472c)
+
+
 
 ## 6.3. FZ-03 | Upravljanje terminima treninga i utakmica
 ### 6.3.1. Detaljna specifikacija upravljanja terminima treninga i utakmica
@@ -333,6 +339,13 @@ Alternativni proces | A <br> (1-3) Kao i standardni proces. <br> (4) Korisnik po
 
 ### 6.4.5. Dijagram podataka
 ![f04_podataka](https://github.com/user-attachments/assets/b9457dbf-3e1b-4d35-9236-8ef36809bbdc)
+
+### 6.4.6 Skice zaslona
+![f04_termini](https://github.com/user-attachments/assets/bfb509c6-699e-40f8-874f-3d9c2584e45e)
+
+![f04_evidentiranje_dolaska](https://github.com/user-attachments/assets/b7feb291-400e-472e-866a-9ecc11a5529d)
+
+
 
 
 ## 6.5. FZ-05 | Evidencija dolazaka
@@ -405,6 +418,16 @@ Alternativni proces | A <br> (1-3) Kao i standardni proces. <br> (4a) Trener uno
 
 ### 6.7.5. Dijagram podataka
 ![f07_podataka](https://github.com/user-attachments/assets/ebbebbee-1e20-468d-988d-0d4a373b3831)
+
+### 6.7.6 Skice zaslona
+![f07_match_management](https://github.com/user-attachments/assets/0e8a6079-bc31-4116-9fd6-11dc5610108a)
+
+![f07_add_match](https://github.com/user-attachments/assets/92cacbeb-eafe-4904-82dc-12eb25f848ec)
+
+![f07_update_match](https://github.com/user-attachments/assets/8c86d203-034d-4292-8c58-46903864cbdf)
+
+![f07_postpone_match](https://github.com/user-attachments/assets/ee2c19b0-3349-4e67-871a-805a5f599fe9)
+
 
 
 
