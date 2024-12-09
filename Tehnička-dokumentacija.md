@@ -300,6 +300,11 @@ Alternativni proces | **Dodavanje:** <br> (1-2) Kao i standardni proces <br> (3)
 
 ### 6.3.6. Slika zaslona "Raspored treninga"
 
+![image](https://github.com/user-attachments/assets/3feebcc3-ea77-4b2c-86ef-2c965050cc59)
+
+### 6.3.7. Slika zaslona "Dodavanje treninga"
+
+
 
 ## 6.4. FZ-04 | Pregled treninga, utakmica i potvrda dolaska
 
