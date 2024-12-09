@@ -295,7 +295,7 @@ Alternativni proces | **Dodavanje:** <br> (1-2) Kao i standardni proces <br> (3)
 
 ### 6.3.3. Dijagram klasa
 
-![FZ3-klasa](https://github.com/user-attachments/assets/efbb976b-28c1-4b29-8231-df30f9dcca97)
+![FZ3-klasa](https://github.com/user-attachments/assets/147572b1-ceb1-4819-8a05-fb9e10036579)
 
 ### 6.3.4. Dijagram aktivnosti za dodavanje treninga
 
