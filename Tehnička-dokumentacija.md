@@ -581,3 +581,4 @@ Nije potrebno podesiti razvojnu okolinu.
 
 
 # 10. Korisnička dokumentacija
+Korisničkoj dokumentaciji se pristupa unutar aplikacija pritiskom gumba F1.
