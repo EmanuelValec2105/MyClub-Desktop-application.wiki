@@ -547,9 +547,35 @@ Alternativni proces | (1-6) Kao i standardni proces. (7) Sustav prepoznaje da ni
 
 # 7. Podaci o testiranju
 
+Login podaci za testiranje:<br>
+Uloga | E-mail | Lozinka
+-- | -- | --
+Administrator | a | a
+Trener | c | c
+Korisnik | u | u
+
+Metode testiranja<br>
+Testiranje aplikacije provedeno je korištenjem unit testova u okviru MSTest okruženja (Microsoft.VisualStudio.TestTools.UnitTesting). Testovi su fokusirani na validaciju korisničkih podataka u procesu uređivanja profila.
+
+Korištene metode testiranja<br>
+Testiranje je provedeno korištenjem jediničnih testova (Unit Testing) koji ispituju metode klase UserProfileServices.
+
+Testovi slijede AAA (Arrange, Act, Assert) model:
+
+Arrange (Priprema) <br>
+Act (Izvršenje)<br>
+Assert (Provjera)<br>
+
+Test | Ulazni podaci | Očekivani rezultat
+-- | -- | --
+Validacija ispravne e-mail adrese | test@gmail.com | true
+Validacija neispravne e-mail adrese | testgmail.com | false
+Validacija ispravne lozinke | TestPass123 | true
+Validacija neispravne lozinke | testpass | false
+
 
 # 8. Podešavanje razvojne okoline
-
+Nije potrebno podesiti razvojnu okolinu.
 
 # 9. Uvođenje programa u rad
 
