@@ -25,6 +25,11 @@ Smjernice za izradu dokumentacije na kolegiju Razvoj programskih proizvoda [Onli
 https://elf.foi.hr/pluginfile.php/195419/mod_resource/content/2/Smjernice%20za%20izradu%20dokumentacije.pdf
 
 ### 5.1.5. Struktura dokumenta
+[Dominik Černjević]
+U poglavlju 5.2 je opisan kontekst i perspektiva našeg softverskog rješenja.
+U poglavlju 5.3 je naveden popis funkcionalnih zahtjeva.
+U poglavlju 5.4 je naveden popis nefunkcionalnih zahtjeva.
+U poglavlju 6. se nalazi dizajn softverskog sustava.
 
 ## 5.2. Općeniti opis
 
@@ -171,39 +176,35 @@ Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
 [Dominik Černjević]
 
 ### 5.4.1. Izgled softvera
+****NZ-1**** - Sustav će omogućiti interakciju s korisnikom preko intuitivnog i responzivnog grafičkog sučelja, prilagođenog za različite veličine ekrana i rezolucije.
 
-****NZ-1**** - Sustav će omogućiti interakciju s korisnikom preko grafičkog sučelja.
+****NZ-2**** - Sustav će omogućiti izmjenu između svijetlog i tamnog načina rada boja, pri čemu će korisnik moći odabrati željeni način rada kroz postavke aplikacije, a preferencije će se spremiti za buduće korištenje.
 
-****NZ-2**** - Sustav će omogućiti izmjenu između svijetlog načina rada boja te tamnog načina rada boja.
-
-****NZ-3**** - Sustav će pratiti korporativan stil sučelja.
+****NZ-3**** - Sustav će pratiti korporativan stil sučelja, koristeći definiranu paletu boja, tipografiju i dizajnerske smjernice organizacije kako bi osigurao vizualni identitet usklađen s brendom.
 
 ### 5.4.2. Upotrebljivost softvera
-
-****NZ-4**** - Sustav će imati provjere nad korisničkim unosom.
+****NZ-4**** - Sustav će imati provjere nad korisničkim unosom, uključujući validaciju obaveznih polja, ograničenja znakova, format podataka (npr. e-mail adrese, brojevi telefona) te sprječavanje SQL injekcija i drugih sigurnosnih prijetnji.
 
 ### 5.4.3. Performanse softvera
+****NZ-5**** - Sustav će biti dostupan 24/7 tijekom cijele godine, uz maksimalno dopušteno vrijeme nedostupnosti od 0,1% godišnje (maksimalno 8,76 sati nedostupnosti godišnje).
 
-****NZ-5**** - Sustav će biti dostupan kroz cijelu godinu u bilo koje doba dana.
-
-****NZ-6**** - Sustav će moći koristiti velik broj osoba istovremeno.
+****NZ-6**** - Sustav će moći koristiti najmanje 2 korisnika istovremeno bez značajnog pada performansi
 
 ### 5.4.4. Izvođenje softvera i okruženje
+****NZ-7**** - Sustav će raditi na računalima s instaliranim Windows 10 i Windows 11 operacijskim sustavom, uz minimalne hardverske zahtjeve:
 
-****NZ-7**** - Sustav će raditi na računalima s instaliranim Windows 10 i Windows 11 operacijskim sustavom.
-
-****NZ-8**** - Sustav treba moći raditi s Google-ovim E-mail poslužiteljem.
+* Procesor: Intel i5 (ili ekvivalentni AMD)
+* RAM: 8 GB
+* Diskovni prostor: 500 MB slobodnog prostora
+* Internetska veza za sinkronizaciju podataka
 
 ### 5.4.5. Sigurnost i privatnost
+****NZ-8**** - Sustav mora imati integriranu zaštitu od vanjskih napada na podatke, uključujući enkripciju podataka u prijenosu (TLS 1.2 ili noviji), zaštitu od DDoS napada te sigurnosne revizije svakih 6 mjeseci.
 
-****NZ-9**** - Sustav mora imati integriranu zaštitu od vanjskih napada na podatke.
+****NZ-9**** - Sustav će baratati podatcima korisnika u skladu s odredbama GDPR-a, uključujući enkripciju osjetljivih podataka, pravo korisnika na pristup i brisanje podataka te zapisivanje pristupa osobnim podacima.
 
-****NZ-10**** - Sustav će baratati podatcima korisnika u skladu s odredbama GDPR-a.
+****NZ-10**** - Sustav će zabraniti međusobni pregled zahtjeva između korisnika implementacijom role-based access control (RBAC), čime će svaki korisnik moći pristupiti isključivo svojim podacima i zahtjevima.
 
-****NZ-11**** - Sustav će zabraniti međusobni pregled zahtjeva.
-
-
-## 5.5. Skice zaslona
 
 # 6. Dizajn softverskog sustava
 
@@ -235,8 +236,6 @@ Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
 
 ### 6.1.4. Dijagram podataka
 ![Podataka_F01](https://github.com/user-attachments/assets/05003dce-6307-4c00-bc1b-11103def91bd)
-
-
 
 
 ## 6.2. FZ-02 | Unos i uređivanje profila sportaša i trenera
