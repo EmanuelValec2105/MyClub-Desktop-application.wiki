@@ -526,7 +526,6 @@ Alternativni proces | (1-6) Kao i standardni proces. (7) Sustav prepoznaje da ni
 ![Podataka_F09](https://github.com/user-attachments/assets/63160d93-9e26-49d1-ade6-09e0f6f27625)
 
 
-
 ## Arhitektura sustava
 
 [Dominik Černjević]
@@ -540,8 +539,10 @@ Alternativni proces | (1-6) Kao i standardni proces. (7) Sustav prepoznaje da ni
 !![kompletan_era](https://github.com/user-attachments/assets/f472ef23-e94f-43cb-93ab-40920f2e6c9e)
 
 ## Kompletan dijagram slučaja
-![kompletan_use_case](https://github.com/user-attachments/assets/be6ae1a1-9717-4fd1-a419-99eafb5369e0)
 
+[Dominik Černjević]
+
+![kompletan_use_case](https://github.com/user-attachments/assets/b08916ea-7b91-4ce1-ad03-2be647502da7)
 
 
 # 7. Podaci o testiranju
@@ -555,6 +556,8 @@ Korisnik | u | u
 
 Metode testiranja<br>
 Testiranje aplikacije provedeno je korištenjem unit testova u okviru MSTest okruženja (Microsoft.VisualStudio.TestTools.UnitTesting). Testovi su fokusirani na validaciju korisničkih podataka u procesu uređivanja profila.
+
+Sve ostale radnje koje iziskuju spajanje na bazu su testirane ručno.
 
 Korištene metode testiranja<br>
 Testiranje je provedeno korištenjem jediničnih testova (Unit Testing) koji ispituju metode klase UserProfileServices.
@@ -577,7 +580,7 @@ Validacija neispravne lozinke | testpass | false
 Nije potrebno podesiti razvojnu okolinu.
 
 # 9. Uvođenje programa u rad
-
+Program se instalira priloženom instalacijskom datotekom.
 
 # 10. Korisnička dokumentacija
 Korisničkoj dokumentaciji se pristupa unutar aplikacija pritiskom gumba F1.
