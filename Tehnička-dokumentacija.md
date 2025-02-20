@@ -537,7 +537,7 @@ Alternativni proces | (1-6) Kao i standardni proces. (7) Sustav prepoznaje da ni
 
 [svi članovi]
 
-![kompletni_era](https://github.com/user-attachments/assets/d2b32866-2e94-47b6-8f24-f11ad6f46641)
+!![kompletan_era](https://github.com/user-attachments/assets/f472ef23-e94f-43cb-93ab-40920f2e6c9e)
 
 ## Kompletan dijagram slučaja
 ![kompletan_use_case](https://github.com/user-attachments/assets/be6ae1a1-9717-4fd1-a419-99eafb5369e0)
