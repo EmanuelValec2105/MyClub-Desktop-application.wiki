@@ -580,7 +580,10 @@ Validacija neispravne lozinke | testpass | false
 Nije potrebno podesiti razvojnu okolinu.
 
 # 9. Uvođenje programa u rad
-Program se instalira priloženom instalacijskom datotekom.
+Program se instalira priloženom instalacijskom datotekom. Nije potrebno nikakvo dodatno podešavanje.
+
+##9.1. Deinstalacija programa
+Program se deinstalira otvaranjem postavka "Dodavanje ili uklanjanje programa" od Windowsa te tamo pronađemo aplikacija naziva "MyClub" i kliknemo na "Deinstaliraj".
 
 # 10. Korisnička dokumentacija
 Korisničkoj dokumentaciji se pristupa unutar aplikacija pritiskom gumba F1.
