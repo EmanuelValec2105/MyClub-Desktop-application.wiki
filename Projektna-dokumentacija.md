@@ -20,12 +20,8 @@ Fran Kundih | fkundih21@student.foi.hr | 0016153545  | fkundih21
 Za razvoj aplikacije odabran je **vodopadni pristup**, koji osigurava linearan tijek razvoja uz jasno definirane faze projekta. Ovaj pristup nam omogučava detaljnu analizu i dizajn zahtjeva prije njihove implementacije. Faze razvoja koje ćemo provesti su planiranje, analiza, dizajn, te u drugoj fazi implementacija i testiranje sustava.
 
 ## 3.2. Terminski plan projekta
-Faza razvoja | Opis | Rok završetka
--|-|-
-Planiranje projekta | Definiranje ciljeva, opsega, korisničkih zahtjeva i dr. | 18.11.2024.
-Analiza  | Dokumentiranje | 5.12.2024
-Dizajn | Izrada dokumentacije, dizajniranje arhitekture sustava, kreiranje dijagrama i skica sustava | 9.12.2024.
-Implementacija | Razvoj aplikacije prema izrađenoj dokumentaciji | 15.1.2024.
+
+![image](https://github.com/user-attachments/assets/257db26b-ca07-4432-a41b-fd99463151c1)
 
 ## 3.3. Zaduženja članova tima
 Ime i prezime | E-mail adresa (FOI) | JMBAG | Github korisničko ime | Odgovornost
