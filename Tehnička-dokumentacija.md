@@ -263,7 +263,7 @@ Alternativni proces | A <br> (1-2) Kao i standardni proces <br> (3) Korisnik upi
 ![f02_aktivnosti](https://github.com/user-attachments/assets/18259a92-9bb8-4fd6-9553-6e1d87d4459b)
 
 ### 6.2.4. Dijagram klasa
-![f02_klasa](https://github.com/user-attachments/assets/50c2f769-6f8d-4eb1-998a-5d3253a7f7c9)
+![f02_klasa](https://github.com/user-attachments/assets/382773bb-0d13-4eb7-980f-990fe92b20e5)
 
 ### 6.2.5. Dijagram podataka
 ![f02_podataka](https://github.com/user-attachments/assets/fbae8677-3e9a-4971-b58e-14568b9b91c0)
@@ -336,7 +336,7 @@ Alternativni proces | A <br> (1-3) Kao i standardni proces. <br> (4) Korisnik po
 ![f04_aktivnosti](https://github.com/user-attachments/assets/f950bbee-1748-48b4-b829-7066b92363fb)
 
 ### 6.4.4. Dijagram klasa
-![f04_klasa](https://github.com/user-attachments/assets/1c0e0a5a-0c09-40bf-8f79-2028914d9dde)
+![f04_klasa](https://github.com/user-attachments/assets/f9ef0fa0-af05-4450-9ed9-4c957e3cbe66)
 
 
 ### 6.4.5. Dijagram podataka
@@ -446,7 +446,7 @@ Alternativni proces | A <br> (1-3) Kao i standardni proces. <br> (4a) Trener uno
 ![f07_aktivnosti](https://github.com/user-attachments/assets/ad799588-b5d1-4204-8a84-e80243bd0df1)
 
 ### 6.7.4. Dijagram klasa
-![f07_klasa](https://github.com/user-attachments/assets/fe2ea817-48f9-4b17-9a34-e695dd84f170)
+![image](https://github.com/user-attachments/assets/854a9e95-6c1f-4460-8135-5770c55c95ce)
 
 ### 6.7.5. Dijagram podataka
 ![f07_podataka](https://github.com/user-attachments/assets/ebbebbee-1e20-468d-988d-0d4a373b3831)
