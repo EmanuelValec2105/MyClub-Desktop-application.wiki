@@ -293,11 +293,11 @@ Alternativni proces | **Dodavanje:** <br> (1-2) Kao i standardni proces <br> (3)
 
 ### 6.3.2. Dijagram podataka
 
-![FZ-3-dijagram_podataka](https://github.com/user-attachments/assets/83048ccf-512f-4b5c-ac02-65bc318e1e70)
+![DijagramPodatakaF03 drawio](https://github.com/user-attachments/assets/9c7951b1-84f5-4335-bc47-19e8e8d4c84d)
 
 ### 6.3.3. Dijagram klasa
 
-![FZ3-klasa](https://github.com/user-attachments/assets/147572b1-ceb1-4819-8a05-fb9e10036579)
+![DijagramKlase-FZ3 drawio](https://github.com/user-attachments/assets/7ea04d5c-5fe4-41b0-8d1c-d61d57704890)
 
 ### 6.3.4. Dijagram aktivnosti za dodavanje treninga
 
@@ -367,11 +367,11 @@ Alternativni proces | Nije primjenjivo.
 
 ### 6.5.2. Dijagram podataka
 
-![FZ-5-datamodel](https://github.com/user-attachments/assets/47da2c8f-a349-4d6e-8044-71b18507986a)
+![DijagramPodatakaF05 drawio](https://github.com/user-attachments/assets/72ecca3f-53ad-4ca6-876d-4ee07b91e1b3)
 
 ### 6.5.3. Dijagram klasa
 
-![FZ5-klasa drawio](https://github.com/user-attachments/assets/fffb9464-d287-49eb-91f0-5ecede71b5ce)
+![DijagramKlase-F05 drawio](https://github.com/user-attachments/assets/6f97f285-d166-43b5-b7d4-470720153728)
 
 ### 6.5.4. Dijagram aktivnosti za bilježenje prisutnosti
 
@@ -482,9 +482,10 @@ Alternativni proces | (1-6) Kao i standardni proces. (7) Sustav prepoznaje da ni
 
 ![FZ8-dij_pod drawio](https://github.com/user-attachments/assets/006e25e8-c66b-4c98-8e63-51a18a30c517)
 
-### 6.8.3. Dijagram klasa
+### 6.8.3. Dijagram
 
-![FZ8-klase](https://github.com/user-attachments/assets/b5dedc4c-b693-4c44-99c7-9bfb7719e093)
+![DijagramKlasa-F08 drawio](https://github.com/user-attachments/assets/fd5f764f-a5df-4be1-af67-06d8b9f43929)
+ klasa
 
 ### 6.8.4. Dijagram aktivnosti
 
