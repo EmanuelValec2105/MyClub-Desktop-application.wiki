@@ -227,15 +227,15 @@ Izvor / Porijeklo| Specifikacija projekta, Fran Kundih
 
 ### 6.1.2. Dijagram aktivnosti
 #### Registracija
-![act_registration](https://github.com/user-attachments/assets/7c7ff5db-0812-4587-a645-1d4e76a069b2)
+![image](https://github.com/user-attachments/assets/bc85c5de-a90d-4c8b-80cb-bd72473b79e2)
 #### Prijava
-![act_login](https://github.com/user-attachments/assets/227c60df-f39a-4a63-9b69-c7e5a6602ca1)
+![image](https://github.com/user-attachments/assets/a1b0eb43-9895-4344-86bc-5aa49aa92149)
 
 ### 6.1.3. Dijagram klasa
-![Klasa_F01](https://github.com/user-attachments/assets/554243c3-8559-498c-b340-8a6b95e53a64)
+![image](https://github.com/user-attachments/assets/72db360c-4784-4359-ac0d-fbca37eed9b7)
 
 ### 6.1.4. Dijagram podataka
-![Podataka_F01](https://github.com/user-attachments/assets/05003dce-6307-4c00-bc1b-11103def91bd)
+![image](https://github.com/user-attachments/assets/0ea65b79-2760-4837-9e82-d940e33fa9f9)
 
 
 ## 6.2. FZ-02 | Unos i uređivanje profila sportaša i trenera
@@ -256,27 +256,23 @@ Alternativni proces | A <br> (1-2) Kao i standardni proces <br> (3) Korisnik upi
 
 
 ### 6.2.2. Dijagram slijeda
-![f02_slijeda](https://github.com/user-attachments/assets/2b277c76-9672-4ee6-8419-e703ce410e21)
-
+![image](https://github.com/user-attachments/assets/3292d05d-9b01-4a87-8d68-637d6e594612)
 
 ### 6.2.3. Dijagram aktivnosti
-![f02_aktivnosti](https://github.com/user-attachments/assets/18259a92-9bb8-4fd6-9553-6e1d87d4459b)
+![image](https://github.com/user-attachments/assets/4b501042-9d3a-4b71-af06-6c05da0168f3)
 
 ### 6.2.4. Dijagram klasa
-![f02_klasa](https://github.com/user-attachments/assets/382773bb-0d13-4eb7-980f-990fe92b20e5)
+![image](https://github.com/user-attachments/assets/80e467ce-3eed-49f0-b48a-aaa7d1a7f79f)
 
 ### 6.2.5. Dijagram podataka
-![f02_podataka](https://github.com/user-attachments/assets/fbae8677-3e9a-4971-b58e-14568b9b91c0)
-
+![image](https://github.com/user-attachments/assets/f1f6fc9c-80a4-4e5c-a4b9-d35a0b6a3eaa)
 
 ### 6.2.6 Skice zaslona
-![f02_profil](https://github.com/user-attachments/assets/87d34d9e-6e3c-4b50-83bf-3f865c50f77e)
-
-![f02_izmjena_profila](https://github.com/user-attachments/assets/7bf356ec-50c7-4ea7-a31d-4ac7ed8a472c)
-
-
+![image](https://github.com/user-attachments/assets/82a10221-7934-4d76-b830-3dde31699d67)
+![image](https://github.com/user-attachments/assets/5c2e6018-9507-4f9b-86a8-2031ae7a72b7)
 
 ## 6.3. FZ-03 | Upravljanje terminima treninga
+[Emanuel Valec]
 ### 6.3.1. Detaljna specifikacija upravljanja terminima treninga
 
 Naziv | Opis
@@ -292,28 +288,22 @@ Standardni proces | **Dodavanje:** <br> (1) Trener otvara formu rasporeda trenin
 Alternativni proces | **Dodavanje:** <br> (1-2) Kao i standardni proces <br> (3) Korisnik ne unosi sve podatke ili unosi datum iz prošlosti. <br> (4) Kao i standardni proces <br> (5) Sustav javlja poruku o grešci. <br> **Mijenjanje:** <br> (1-2) Kao i standardni proces <br> (3) Korisnik briše i ostavlja prazna polja ili mijenja datum u datum iz prošlosti. <br> (4) Kao i standardni proces <br> (5) Sustav javlja poruku o grešci.
 
 ### 6.3.2. Dijagram podataka
-
-![DijagramPodatakaF03 drawio](https://github.com/user-attachments/assets/9c7951b1-84f5-4335-bc47-19e8e8d4c84d)
+![image](https://github.com/user-attachments/assets/22ef794d-2ef2-4249-9da0-f45abf696798)
 
 ### 6.3.3. Dijagram klasa
-
-![DijagramKlase-FZ3 drawio](https://github.com/user-attachments/assets/7ea04d5c-5fe4-41b0-8d1c-d61d57704890)
+![image](https://github.com/user-attachments/assets/c3bd5e52-3b41-452c-8cb1-7dd28a175971)
 
 ### 6.3.4. Dijagram aktivnosti za dodavanje treninga
-
-![FZ3-dodavanje-dij-akt](https://github.com/user-attachments/assets/f838c413-7bcf-466e-abfd-def0326ba955)
+![image](https://github.com/user-attachments/assets/26845214-de29-4aa4-9701-96dc4b36133b)
 
 ### 6.3.5. Dijagram aktivnosti za brisanje treninga
-
-![FZ3-brisanje-aktivnost](https://github.com/user-attachments/assets/c99c0aeb-000c-4b12-b36e-01e50a32cceb)
+![image](https://github.com/user-attachments/assets/24be35b7-ca28-4d78-8f99-9a1eb2378454)
 
 ### 6.3.6. Slika zaslona "Raspored treninga"
-
-![image](https://github.com/user-attachments/assets/3feebcc3-ea77-4b2c-86ef-2c965050cc59)
+![image](https://github.com/user-attachments/assets/96e74994-9366-4100-b77c-d1ac646b6ee6)
 
 ### 6.3.7. Slika zaslona "Dodavanje treninga"
-
-![image](https://github.com/user-attachments/assets/0b7c2e2d-ede5-46d1-9282-01bfad4b7353)
+![image](https://github.com/user-attachments/assets/f269ca6b-1787-4c26-8e5b-09cc4587075c)
 
 ## 6.4. FZ-04 | Pregled treninga, utakmica i potvrda dolaska
 
@@ -330,27 +320,27 @@ Standardni proces | (1) Korisnik pristupa formi za treninge i utakmice. <br> (2)
 Alternativni proces | A <br> (1-3) Kao i standardni proces. <br> (4) Korisnik pokušava potvrditi dolazak nakon isteka vremena za prijavu. <br> (5) Sustav prikazuje poruku o isteku roka za prijavu. <br> B <br> (1-3) Kao i standardni proces. <br> (4) Sustav ne uspijeva pohraniti potvrdu dolaska zbog tehničke greške. <br> (5) Sustav prikazuje poruku greške i omogućava ponovno pokušavanje. <br>
 
 ### 6.4.2. Dijagram slijeda
-![f04_slijeda](https://github.com/user-attachments/assets/6cf07031-30f6-4e62-b5ef-32f5abdb98b1)
+![image](https://github.com/user-attachments/assets/54ff89e8-c8d9-4b4d-8799-b6f42c40af91)
 
 ### 6.4.3. Dijagram aktivnosti
-![f04_aktivnosti](https://github.com/user-attachments/assets/f950bbee-1748-48b4-b829-7066b92363fb)
+![image](https://github.com/user-attachments/assets/21198f19-69f6-4740-91e6-e2bb6d8ec657)
 
 ### 6.4.4. Dijagram klasa
-![f04_klasa](https://github.com/user-attachments/assets/f9ef0fa0-af05-4450-9ed9-4c957e3cbe66)
-
+![image](https://github.com/user-attachments/assets/de5b8656-1eb4-4493-92ee-182291a753a0)
 
 ### 6.4.5. Dijagram podataka
-![f04_podataka](https://github.com/user-attachments/assets/b9457dbf-3e1b-4d35-9236-8ef36809bbdc)
+![image](https://github.com/user-attachments/assets/66d379d7-d02b-43e9-bcc1-d8a53e24e51a)
 
 ### 6.4.6 Skice zaslona
-![f04_termini](https://github.com/user-attachments/assets/bfb509c6-699e-40f8-874f-3d9c2584e45e)
+![image](https://github.com/user-attachments/assets/209a7733-4d52-4879-89c0-5b3a03110322)
 
-![f04_evidentiranje_dolaska](https://github.com/user-attachments/assets/b7feb291-400e-472e-866a-9ecc11a5529d)
+![image](https://github.com/user-attachments/assets/98b6d169-e6ea-4e03-867f-8ea916a11e57)
 
 
 
 
 ## 6.5. FZ-05 | Evidencija dolazaka
+[Emanuel Valec]
 ### 6.5.1. Detaljna specifikacija evidencije dolazaka
 
 Naziv | Opis
@@ -366,36 +356,28 @@ Standardni proces | **Trener:** <br> (1) Trener otvara listu evidencije sportaš
 Alternativni proces | Nije primjenjivo.
 
 ### 6.5.2. Dijagram podataka
-
-![DijagramPodatakaF05 drawio](https://github.com/user-attachments/assets/72ecca3f-53ad-4ca6-876d-4ee07b91e1b3)
+![image](https://github.com/user-attachments/assets/3c982dad-8241-4a53-9a1d-78b019b5de1d)
 
 ### 6.5.3. Dijagram klasa
-
-![DijagramKlase-F05 drawio](https://github.com/user-attachments/assets/6f97f285-d166-43b5-b7d4-470720153728)
+![image](https://github.com/user-attachments/assets/dbe0dad6-5d49-4e31-84e9-85434225e611)
 
 ### 6.5.4. Dijagram aktivnosti za bilježenje prisutnosti
-
-![FZ5-dodavanje-dij-akt drawio (2)](https://github.com/user-attachments/assets/77c0e443-cdcb-4c42-a857-481bdf2863fa)
+![image](https://github.com/user-attachments/assets/5ab7842e-a3a1-408c-a634-6ffd856a5fa8)
 
 ### 6.5.5. Dijagram aktivnosti za pregled prisutnosti
-
-![FZ5-prikaz_prisutnosti drawio](https://github.com/user-attachments/assets/dfa34988-0f9a-4362-9155-28d7e88dfd11)
+![image](https://github.com/user-attachments/assets/0138db71-549e-496e-b4b3-7bbc1553f294)
 
 ### 6.5.6. Dijagram aktivnosti za generiranje izvještaja
-
-![FZ5-izvještaj-dij-akt drawio](https://github.com/user-attachments/assets/3983bc76-92e3-4bb6-b314-60a4b52c0ef0)
+![image](https://github.com/user-attachments/assets/3e240490-db6b-4427-8e72-ace332b7c89d)
 
 ### 6.5.7. Slika zaslona "Bilježenje prisutnosti"
-
-![image](https://github.com/user-attachments/assets/ea575143-c02a-410b-af2a-732387d43f1f)
+![image](https://github.com/user-attachments/assets/622a0dd9-7380-4665-8787-2d53e319706d)
 
 ### 6.5.8. Slika zaslona "Pregled prisutnosti"
-
-![image](https://github.com/user-attachments/assets/04cb798b-9e55-4eb2-8006-5502465c7352)
+![image](https://github.com/user-attachments/assets/7688dc39-8eae-4a34-80c7-79bab25085cf)
 
 ### 6.5.9. Slika zaslona "Izrada izvještaja"
-
-![image](https://github.com/user-attachments/assets/5bfaf26e-dad5-4cf7-8536-ed900e997c76)
+![image](https://github.com/user-attachments/assets/5aae593a-7bcc-44d5-9b18-441b4f31f51a)
 
 ## 6.6. FZ-06 | Evidencija članarina i plaćanja
 [Fran Kundih]
@@ -417,12 +399,11 @@ Alternativni proces | Nije primjenjivo.
 
 
 ### 6.6.2. Dijagram aktivnosti
-![act_memberships](https://github.com/user-attachments/assets/61d921ce-f234-4ae9-bcac-6af1fbd82f42)
+![image](https://github.com/user-attachments/assets/6a823aa8-f15c-4c62-a3c9-5e1d8fb69419)
 ### 6.6.3. Dijagram klasa
-![Klasa_F06](https://github.com/user-attachments/assets/78860262-d03f-480b-8dd1-65da71901a6a)
+![image](https://github.com/user-attachments/assets/1ca36615-24ff-48ae-8279-e5e95ec22956)
 ### 6.6.4. Dijagram podataka
-![Podatala_F06](https://github.com/user-attachments/assets/1797cac1-dcb9-4295-9f4f-832b116f4423)
-
+![image](https://github.com/user-attachments/assets/b353f4c6-9550-464c-aa05-aff43e88d1d8)
 
 
 ## 6.7. FZ-07 | Upravljanje utakmicama
@@ -440,30 +421,29 @@ Standardni proces | (1) Trener pristupa formi za upravljanje treninzima i utakmi
 Alternativni proces | A <br> (1-3) Kao i standardni proces. <br> (4a) Trener unosi termin koji se preklapa s postojećim. <br> (5) Sustav prikazuje poruku o konfliktu i traži novi unos. <br> (6) Trener unosi ispravan termin. <br> (7) Sustav spremi promjenu <br> (8) Sustav šalje obavijest sportašima putem e-maila. <br> (9) Sustav ažurira prikaz stanja utakmice za sve korisnike.
 
 ### 6.7.2. Dijagram slijeda
-![f07_slijeda](https://github.com/user-attachments/assets/dce147b8-35cb-4c63-9f1d-7fe067f1ff34)
+![image](https://github.com/user-attachments/assets/0e4476e1-a000-4132-9ded-014973081917)
 
 ### 6.7.3. Dijagram aktivnosti
-![f07_aktivnosti](https://github.com/user-attachments/assets/ad799588-b5d1-4204-8a84-e80243bd0df1)
+![image](https://github.com/user-attachments/assets/634cf2c2-0583-4e89-b284-046c2cff3ee6)
 
 ### 6.7.4. Dijagram klasa
-![image](https://github.com/user-attachments/assets/854a9e95-6c1f-4460-8135-5770c55c95ce)
+![image](https://github.com/user-attachments/assets/a3575903-fd00-4fc5-99e2-09c5f791a38f)
 
 ### 6.7.5. Dijagram podataka
-![f07_podataka](https://github.com/user-attachments/assets/ebbebbee-1e20-468d-988d-0d4a373b3831)
+![image](https://github.com/user-attachments/assets/5adf108b-8254-4086-a4c9-41d89392e239)
 
 ### 6.7.6 Skice zaslona
-![f07_match_management](https://github.com/user-attachments/assets/0e8a6079-bc31-4116-9fd6-11dc5610108a)
+![image](https://github.com/user-attachments/assets/69553645-b861-432f-9ddf-6944dbdcc322)
 
-![f07_add_match](https://github.com/user-attachments/assets/92cacbeb-eafe-4904-82dc-12eb25f848ec)
+![image](https://github.com/user-attachments/assets/bb265719-b35f-4a29-ae06-8ce9318b1216)
 
-![f07_update_match](https://github.com/user-attachments/assets/8c86d203-034d-4292-8c58-46903864cbdf)
+![image](https://github.com/user-attachments/assets/f6c22760-f657-48ca-b4df-9d404f971ae9)
 
-![f07_postpone_match](https://github.com/user-attachments/assets/ee2c19b0-3349-4e67-871a-805a5f599fe9)
-
+![image](https://github.com/user-attachments/assets/f3a99772-ec89-421e-9db0-e231c1b827d2)
 
 
 ## 6.8. FZ-08 | Izrada izvještaja utakmice
-
+[Emanuel Valec]
 ### 6.8.1. Detaljna specifikacija izrade izvještaja utakmice
 
 Naziv | Opis
@@ -480,26 +460,21 @@ Alternativni proces | (1-6) Kao i standardni proces. (7) Sustav prepoznaje da ni
 
 ### 6.8.2. Dijagram podataka
 
-![FZ8-dij_pod drawio](https://github.com/user-attachments/assets/006e25e8-c66b-4c98-8e63-51a18a30c517)
+![image](https://github.com/user-attachments/assets/7e78886c-63bb-4185-938b-846184dffb19)
 
-### 6.8.3. Dijagram
-
-![DijagramKlasa-F08 drawio](https://github.com/user-attachments/assets/fd5f764f-a5df-4be1-af67-06d8b9f43929)
- klasa
+### 6.8.3. Dijagram klasa
+![image](https://github.com/user-attachments/assets/c3a899c6-c389-42aa-9e21-a08cdd6156b9)
 
 ### 6.8.4. Dijagram aktivnosti
-
-![FZ8-izvjestaj drawio](https://github.com/user-attachments/assets/87a78ba6-7cc8-45db-bbe3-361320b968c6)
+![image](https://github.com/user-attachments/assets/ef317378-42c5-42bc-83fc-5313a23696d3)
 
 ### 6.8.5. Slika zaslona "Odabir utakmice za izvještaj"
-
-![image](https://github.com/user-attachments/assets/f39ac18c-41f3-4615-80b3-c3b957060888)
+![image](https://github.com/user-attachments/assets/843bab2b-6763-4664-821e-f77bc8e04d30)
 
 ### 6.8.5. Slika zaslona "Izrada izvještaja"
+![image](https://github.com/user-attachments/assets/4f8d776d-e150-4203-94fb-d26ddddf9fc6)
 
-![image](https://github.com/user-attachments/assets/492a5109-d56f-4501-86af-fc37b54082e9)
-
-## 6.9. FZ-09 | POcjenivanje sportaša
+## 6.9. FZ-09 | Procjenivanje sportaša
 [Fran Kundih]
 ### 6.9.1. Detaljna specifikacija ocjenivanja sportaša
 
@@ -518,33 +493,31 @@ Alternativni proces | (1-6) Kao i standardni proces. (7) Sustav prepoznaje da ni
 
 
 ### 6.9.2. Dijagram aktivnosti
-![act_rating](https://github.com/user-attachments/assets/1afb11fb-dbe6-47ba-bbdf-9d6ca1612975)
+![image](https://github.com/user-attachments/assets/0c559754-3c38-4d71-bbf1-0f369a76727d)
 
 ### 6.9.3. Dijagram klasa
-![Klasa_F09](https://github.com/user-attachments/assets/3e841225-8552-432f-b529-3d9b67b798c0)
+![image](https://github.com/user-attachments/assets/28aabf6b-fba9-4968-b747-57a992c03e8c)
 
 ### 6.9.4. Dijagram podataka
-![Podataka_F09](https://github.com/user-attachments/assets/63160d93-9e26-49d1-ade6-09e0f6f27625)
+![image](https://github.com/user-attachments/assets/ad08d27b-3379-43a2-a4c1-b0cb5e491bf4)
 
 
 ## Arhitektura sustava
 
 [Dominik Černjević]
 
-![arhitektura](https://github.com/user-attachments/assets/ee5c1f9c-7ed3-4241-ade9-4dd58b849951)
+![image](https://github.com/user-attachments/assets/6ecd6cfb-a4fb-4ee7-b9d8-3e1cc2b00776)
 
 ## Kompletan model podataka (ERA model)
 
 [svi članovi]
 
-!![kompletan_era](https://github.com/user-attachments/assets/f472ef23-e94f-43cb-93ab-40920f2e6c9e)
+![image](https://github.com/user-attachments/assets/c7b6638a-7e64-4df6-8983-a09231292550)
 
 ## Kompletan dijagram slučaja
 
 [Dominik Černjević]
-
-![kompletan_use_case](https://github.com/user-attachments/assets/b08916ea-7b91-4ce1-ad03-2be647502da7)
-
+![image](https://github.com/user-attachments/assets/d5d4e9f1-e106-47bc-a202-d3ed0f6314e1)
 
 # 7. Podaci o testiranju
 
