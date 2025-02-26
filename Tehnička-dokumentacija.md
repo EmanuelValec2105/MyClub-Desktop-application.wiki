@@ -300,10 +300,10 @@ Alternativni proces | **Dodavanje:** <br> (1-2) Kao i standardni proces <br> (3)
 ![image](https://github.com/user-attachments/assets/24be35b7-ca28-4d78-8f99-9a1eb2378454)
 
 ### 6.3.6. Slika zaslona "Raspored treninga"
-![image](https://github.com/user-attachments/assets/96e74994-9366-4100-b77c-d1ac646b6ee6)
+![image](https://github.com/user-attachments/assets/d667f56c-c4b2-4a16-b9ab-45feea3c362f)
 
 ### 6.3.7. Slika zaslona "Dodavanje treninga"
-![image](https://github.com/user-attachments/assets/f269ca6b-1787-4c26-8e5b-09cc4587075c)
+![image](https://github.com/user-attachments/assets/2003f780-bfed-40b7-8755-fb50ec20999c)
 
 ## 6.4. FZ-04 | Pregled treninga, utakmica i potvrda dolaska
 
@@ -371,13 +371,13 @@ Alternativni proces | Nije primjenjivo.
 ![image](https://github.com/user-attachments/assets/3e240490-db6b-4427-8e72-ace332b7c89d)
 
 ### 6.5.7. Slika zaslona "Bilježenje prisutnosti"
-![image](https://github.com/user-attachments/assets/622a0dd9-7380-4665-8787-2d53e319706d)
+![image](https://github.com/user-attachments/assets/045f241c-771f-411a-bf9c-99f1e51f037c)
 
 ### 6.5.8. Slika zaslona "Pregled prisutnosti"
-![image](https://github.com/user-attachments/assets/7688dc39-8eae-4a34-80c7-79bab25085cf)
+![image](https://github.com/user-attachments/assets/bb711d19-edbe-4c30-a595-19eae3b9b194)
 
 ### 6.5.9. Slika zaslona "Izrada izvještaja"
-![image](https://github.com/user-attachments/assets/5aae593a-7bcc-44d5-9b18-441b4f31f51a)
+![image](https://github.com/user-attachments/assets/67d6831c-4688-43af-abaf-1acf19b82bfb)
 
 ## 6.6. FZ-06 | Evidencija članarina i plaćanja
 [Fran Kundih]
@@ -468,11 +468,8 @@ Alternativni proces | (1-6) Kao i standardni proces. (7) Sustav prepoznaje da ni
 ### 6.8.4. Dijagram aktivnosti
 ![image](https://github.com/user-attachments/assets/ef317378-42c5-42bc-83fc-5313a23696d3)
 
-### 6.8.5. Slika zaslona "Odabir utakmice za izvještaj"
-![image](https://github.com/user-attachments/assets/843bab2b-6763-4664-821e-f77bc8e04d30)
-
 ### 6.8.5. Slika zaslona "Izrada izvještaja"
-![image](https://github.com/user-attachments/assets/4f8d776d-e150-4203-94fb-d26ddddf9fc6)
+![image](https://github.com/user-attachments/assets/e61f7810-cc6e-4fed-9665-3f63bbf8b36a)
 
 ## 6.9. FZ-09 | Procjenivanje sportaša
 [Fran Kundih]
